@@ -2105,6 +2105,24 @@
    "zh": [
     "三值权重"
    ]
+  },
+  {
+   "slug": "news-261129-a",
+   "all": [
+    "speculative encoding"
+   ],
+   "ko": [
+    "캐시 번역"
+   ],
+   "en": [
+    "cache translation"
+   ],
+   "ja": [
+    "キャッシュ翻訳"
+   ],
+   "zh": [
+    "缓存翻译"
+   ]
   }
  ]
 }

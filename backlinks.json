@@ -68,6 +68,7 @@
 "llm-proxy-model-routing"
 ],
 "ai-embedding": [
+"news-261129-a",
 "news-261119-a",
 "news-261114-a",
 "news-261112-a",
@@ -277,6 +278,7 @@
 "claude-tokens"
 ],
 "ai-quantization": [
+"news-261129-a",
 "news-261128-a",
 "news-261127-a",
 "ml-map",
@@ -363,6 +365,7 @@
 "news-harness-3"
 ],
 "ai-subagent": [
+"news-261129-a",
 "news-261125-a",
 "news-261118-a",
 "news-261115-a",
@@ -943,6 +946,7 @@
 "ai-generative"
 ],
 "ml-inference": [
+"news-261129-a",
 "news-261128-a",
 "ai-quantization",
 "ml-map",
@@ -994,6 +998,7 @@
 "ai-llm"
 ],
 "ml-transformer": [
+"news-261129-a",
 "news-261127-a",
 "news-261106-a",
 "ai-finetuning",

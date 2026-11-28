@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261129-a",
+    "title": "speculative encoding, 한 모델이 읽은 문서를 다른 모델이 다시 읽지 않게 은닉 상태를 번역해 넘기는 Ramp Labs·Baseten의 번역기",
+    "date": "2026-11-29",
+    "tags": [
+      "공부노트",
+      "AI",
+      "에이전트"
+    ],
+    "series": "AI 원리",
+    "emoji": "🔀",
+    "summary": "에이전트끼리 문서를 넘길 때마다 받는 모델이 처음부터 다시 읽는다는 걸 이번에 알았다. 그걸 건너뛰려고 모델 7개 사이를 번역기 하나로 잇는 방법을 읽어 봤다.",
+    "title_en": "Speculative encoding: Ramp Labs and Baseten's translator that passes hidden states along so the next model doesn't reread the document",
+    "summary_en": "I learned that every time agents hand off a document, the receiving model reads it all over again. So I read up on a method that links seven models with a single translator to skip that.",
+    "title_ja": "speculative encoding、あるモデルが読んだ文書を別のモデルが読み直さないよう隠れ状態を翻訳して渡す Ramp Labs・Baseten の翻訳器",
+    "summary_ja": "エージェント同士で文書を渡すたびに、受け取る側のモデルが最初から読み直していると今回知った。それを飛ばすために、7つのモデルを翻訳器ひとつでつなぐ方法を読んでみた。",
+    "title_zh": "speculative encoding:把隐藏状态翻译过去,让下一个模型不必重读文档的 Ramp Labs 和 Baseten 翻译器",
+    "summary_zh": "这次才知道,智能体之间每交接一次文档,接收方模型都要从头再读一遍。于是读了一个用一个翻译器连起 7 个模型、跳过这一步的方法。"
+  },
+  {
     "slug": "news-261128-a",
     "title": "Ternary Bonsai 2.5, 가중치를 -1·0·1 세 값으로만 적어서 27B 모델을 6GB에 넣은 PrismML의 에이전트용 모델",
     "date": "2026-11-28",
