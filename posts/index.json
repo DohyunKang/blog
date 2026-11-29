@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261130-a",
+    "title": "Ming-Image-0.2-Design, 프롬프트를 좌표 붙은 레이어 설계도로 먼저 바꾸고 그리는 앤트그룹의 디자인 이미지 모델",
+    "date": "2026-11-30",
+    "tags": [
+      "공부노트",
+      "AI",
+      "AI 모델"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🎨",
+    "summary": "글자 많은 디자인 이미지를 노린 공개 모델이 화제라 열어 봤더니, 6B는 그리는 부분뿐이고 앞에 읽는 모델과 설계도 단계가 따로 있더라.",
+    "title_en": "Ming-Image-0.2-Design: Ant Group's design image model that turns the prompt into a layer blueprint with coordinates before drawing",
+    "summary_en": "An open model for text-heavy design images was everywhere, so I looked inside. The 6B is only the drawing part; there's a separate reading model and a blueprint step in front of it.",
+    "title_ja": "Ming-Image-0.2-Design、プロンプトを座標付きのレイヤー設計図に先に変えてから描くアントグループのデザイン画像モデル",
+    "summary_ja": "文字の多いデザイン画像を狙った公開モデルが話題だったので中を見たら、6Bは描く部分だけで、前に読むモデルと設計図の段階が別にあった。",
+    "title_zh": "Ming-Image-0.2-Design:先把提示词改写成带坐标的图层设计图再画的蚂蚁集团设计图像模型",
+    "summary_zh": "一个面向文字密集设计图的开放模型很火,打开一看,6B 只是画图部分,前面还另有读提示词的模型和设计图这一步。"
+  },
+  {
     "slug": "news-261129-a",
     "title": "speculative encoding, 한 모델이 읽은 문서를 다른 모델이 다시 읽지 않게 은닉 상태를 번역해 넘기는 Ramp Labs·Baseten의 번역기",
     "date": "2026-11-29",

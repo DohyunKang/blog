@@ -2123,6 +2123,24 @@
    "zh": [
     "缓存翻译"
    ]
+  },
+  {
+   "slug": "news-261130-a",
+   "ko": [
+    "레이어 분해",
+    "이미지 레이어 분해"
+   ],
+   "en": [
+    "layer decomposition",
+    "image layer decomposition"
+   ],
+   "ja": [
+    "レイヤー分解"
+   ],
+   "zh": [
+    "图层分解",
+    "图层拆分"
+   ]
   }
  ]
 }
