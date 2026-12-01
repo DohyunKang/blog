@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261202-a",
+    "title": "Amazon Ergo, 층 네 개 중 세 개는 바로 앞 512토큰만 보는 아마존의 1.1T 오픈 웨이트 코딩 모델",
+    "date": "2026-12-02",
+    "tags": [
+      "공부노트",
+      "AI",
+      "LLM"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🪟",
+    "summary": "아마존이 1.1T 모델을 가중치째 풀었길래 열어 봤더니, 대부분의 층이 가까운 512토큰만 보고 라이선스엔 매출 조건이 하나 붙어 있었다.",
+    "title_en": "Amazon Ergo: Amazon's 1.1T open-weights coding model where three of every four layers only see the last 512 tokens",
+    "summary_en": "Amazon put out the weights of a 1.1T model, so I opened it up. Most of its layers only look at the nearest 512 tokens, and the license has one revenue condition.",
+    "title_ja": "Amazon Ergo、4層のうち3層は直前の512トークンしか見ないAmazonの1.1Tオープンウェイト・コーディングモデル",
+    "summary_ja": "Amazonが1.1Tのモデルを重みごと出したので中を見たら、ほとんどの層は近くの512トークンだけを見ていて、ライセンスには売上の条件が一つ付いていた。",
+    "title_zh": "Amazon Ergo:每四层里三层只看前面 512 个 token 的亚马逊 1.1T 开放权重编程模型",
+    "summary_zh": "亚马逊把一个 1.1T 模型连权重一起放了出来,打开一看,大部分层只看最近的 512 个 token,许可证里还附了一个营收条件。"
+  },
+  {
     "slug": "news-261201-a",
     "title": "GigaChat 4, 층 네 개 중 세 개는 요약만 들고 가고 하나만 골라 다시 읽는 스베르의 708B 오픈 모델",
     "date": "2026-12-01",

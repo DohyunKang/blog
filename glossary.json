@@ -2165,6 +2165,29 @@
     "线性注意力",
     "稀疏注意力"
    ]
+  },
+  {
+   "slug": "news-261202-a",
+   "all": [
+    "SWA"
+   ],
+   "ko": [
+    "슬라이딩 윈도우 어텐션",
+    "글로벌 어텐션"
+   ],
+   "en": [
+    "sliding window attention",
+    "sliding-window attention",
+    "global attention"
+   ],
+   "ja": [
+    "スライディングウィンドウアテンション",
+    "グローバルアテンション"
+   ],
+   "zh": [
+    "滑动窗口注意力",
+    "全局注意力"
+   ]
   }
  ]
 }
