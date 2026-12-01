@@ -16,6 +16,7 @@
 "news-repo-2"
 ],
 "ai-context": [
+"news-261201-a",
 "news-261114-a",
 "cloud-k8s-intro",
 "agent-orchestration",
@@ -951,6 +952,7 @@
 "ai-generative"
 ],
 "ml-inference": [
+"news-261201-a",
 "news-261129-a",
 "news-261128-a",
 "ai-quantization",
@@ -1003,6 +1005,7 @@
 "ai-llm"
 ],
 "ml-transformer": [
+"news-261201-a",
 "news-261130-a",
 "news-261129-a",
 "news-261127-a",

@@ -2141,6 +2141,30 @@
     "图层分解",
     "图层拆分"
    ]
+  },
+  {
+   "slug": "news-261201-a",
+   "all": [
+    "Gated DeltaNet"
+   ],
+   "ko": [
+    "선형 어텐션",
+    "희소 어텐션",
+    "하이브리드 어텐션"
+   ],
+   "en": [
+    "linear attention",
+    "sparse attention",
+    "hybrid attention"
+   ],
+   "ja": [
+    "線形アテンション",
+    "スパースアテンション"
+   ],
+   "zh": [
+    "线性注意力",
+    "稀疏注意力"
+   ]
   }
  ]
 }
