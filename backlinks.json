@@ -259,9 +259,13 @@
 "news-repo-3"
 ],
 "ai-multimodal": [
+"news-261203-a",
 "news-261130-a",
 "ai-map",
 "ai-models"
+],
+"ai-observability": [
+"news-261203-a"
 ],
 "ai-ontology-triple": [
 "news-261112-a",
@@ -999,6 +1003,7 @@
 "bd-supervised"
 ],
 "ml-pretraining": [
+"news-261203-a",
 "ai-finetuning",
 "ml-map",
 "ai-map",

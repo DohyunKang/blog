@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261203-a",
+    "title": "Unlimited SVG, 그림을 픽셀 대신 고쳐 쓸 수 있는 SVG 코드로 한 줄씩 다시 써 주는 바이두의 0.5B 활성 모델",
+    "date": "2026-12-03",
+    "tags": [
+      "공부노트",
+      "AI",
+      "AI 모델"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "✏️",
+    "summary": "사진 한 장을 고칠 수 있는 SVG로 바꿔 준다길래 열어 봤더니, 이미지는 1,024토큰으로 줄이고 코드는 가벼운 MoE로 1만 토큰 넘게 써 내려가는 구조였다.",
+    "title_en": "Unlimited SVG: Baidu's 0.5B-active model that rewrites a picture as editable SVG code, line by line, instead of pixels",
+    "summary_en": "It claimed to turn a single photo into an editable SVG, so I opened it up. The image gets squeezed into 1,024 tokens, and a light MoE writes out more than 10,000 tokens of code.",
+    "title_ja": "Unlimited SVG、絵をピクセルではなく手直しできるSVGコードとして1行ずつ書き直すBaiduの0.5Bアクティブモデル",
+    "summary_ja": "写真1枚を直せるSVGに変えてくれるというので中を見たら、画像は1,024トークンに縮めて、コードは軽いMoEで1万トークン以上書いていく作りだった。",
+    "title_zh": "Unlimited SVG:不用像素、而是把图片一行行重写成可编辑 SVG 代码的百度 0.5B 激活模型",
+    "summary_zh": "听说能把一张照片变成可以修改的 SVG,打开一看,图片被压成 1,024 个 token,代码则由轻量的 MoE 一口气写出 1 万多个 token。"
+  },
+  {
     "slug": "news-261202-a",
     "title": "Amazon Ergo, 층 네 개 중 세 개는 바로 앞 512토큰만 보는 아마존의 1.1T 오픈 웨이트 코딩 모델",
     "date": "2026-12-02",
