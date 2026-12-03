@@ -2208,6 +2208,43 @@
     "视觉 token",
     "图片矢量化"
    ]
+  },
+  {
+   "slug": "qps-users-data-license",
+   "all": [
+    "QPS",
+    "CC BY-NC"
+   ],
+   "ko": [
+    "리틀의 법칙",
+    "동시 사용자",
+    "병렬 효율",
+    "암달의 법칙",
+    "데이터 누수",
+    "공식 분할"
+   ],
+   "en": [
+    "Little's law",
+    "concurrent users",
+    "parallel efficiency",
+    "Amdahl's law",
+    "data leakage",
+    "official split"
+   ],
+   "ja": [
+    "リトルの法則",
+    "同時ユーザー",
+    "並列効率",
+    "アムダールの法則",
+    "データリーク"
+   ],
+   "zh": [
+    "利特尔法则",
+    "并发用户",
+    "并行效率",
+    "阿姆达尔定律",
+    "数据泄漏"
+   ]
   }
  ]
 }

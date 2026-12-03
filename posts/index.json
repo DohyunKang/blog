@@ -4870,5 +4870,24 @@
     "summary_ja": "実装が安くなった今、大事になったものと、自分で決めたルールを書いた。",
     "title_zh": "AI替人写代码的时代，我靠什么吃饭",
     "summary_zh": "AI写代码的时代，靠什么吃饭。除了实现，留给人的是什么，我想了想。"
+  },
+  {
+    "slug": "qps-users-data-license",
+    "title": "초당 요청 수를 사람 수로 바꿀 때, 그리고 데이터를 써도 되는지",
+    "date": "2026-12-03",
+    "tags": [
+      "공부노트",
+      "AI",
+      "CS"
+    ],
+    "series": "프로젝트에서 나온 개념",
+    "emoji": "🧮",
+    "summary": "문서 문장을 다듬다가 숫자끼리 안 맞는 곳을 맞추면서, 처리량과 동시 사용자, 데이터 라이선스를 다시 봤다.",
+    "title_en": "Turning Requests per Second into People, and Whether You May Use the Data",
+    "summary_en": "While polishing a document I ended up fixing numbers that didn't agree, and looked again at throughput, concurrent users and data licenses.",
+    "title_ja": "1秒あたりのリクエスト数を人数に変えるとき、そしてデータを使っていいか",
+    "summary_ja": "文書の文章を直していたら数字が合わないところを合わせることになって、処理量と同時ユーザー、データライセンスを見直した。",
+    "title_zh": "把每秒请求数换算成人数时，以及数据能不能用",
+    "summary_zh": "改文档时顺手把对不上的数字对齐，又重新看了吞吐量、并发用户和数据许可证。"
   }
 ]
