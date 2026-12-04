@@ -2245,6 +2245,32 @@
     "阿姆达尔定律",
     "数据泄漏"
    ]
+  },
+  {
+   "slug": "news-261204-a",
+   "all": [
+    "GRPO",
+    "MolmoWeb"
+   ],
+   "ko": [
+    "웹 에이전트",
+    "LLM 판정자",
+    "비동기 강화학습"
+   ],
+   "en": [
+    "web agent",
+    "web agents",
+    "LLM judge",
+    "asynchronous RL"
+   ],
+   "ja": [
+    "ウェブエージェント",
+    "LLMジャッジ"
+   ],
+   "zh": [
+    "网页智能体",
+    "LLM 评判"
+   ]
   }
  ]
 }

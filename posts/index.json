@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261204-a",
+    "title": "MolmoWeb 2, 스크린샷만 보고 한 걸음씩 클릭하다가 실제 웹사이트에서 강화학습까지 한 Ai2의 오픈 웹 에이전트",
+    "date": "2026-12-04",
+    "tags": [
+      "공부노트",
+      "AI",
+      "에이전트"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🧭",
+    "summary": "오픈 모델이 웹 일에서 Opus를 이겼다길래 열어 봤더니, 화면 한 장과 최근 행동 30개만 보고 다음 클릭 하나를 고르는 구조를 실제 사이트에서 다시 훈련한 거였다.",
+    "title_en": "MolmoWeb 2: Ai2's open web agent that clicks one step at a time from screenshots alone, then trained with RL on live websites",
+    "summary_en": "I heard an open model beat Opus at web tasks, so I opened it up. It picks one next click from a single screenshot and its last 30 actions, and was trained again on real sites.",
+    "title_ja": "MolmoWeb 2、スクリーンショットだけを見て1歩ずつクリックし、実際のサイトで強化学習までしたAi2のオープンなウェブエージェント",
+    "summary_ja": "オープンモデルがウェブ作業でOpusに勝ったというので中を見たら、画面1枚と直近の行動30件だけで次のクリックを1つ選ぶ作りを、実際のサイトで鍛え直したものだった。",
+    "title_zh": "MolmoWeb 2:只看截图一步步点击、还在真实网站上做了强化学习的 Ai2 开放网页智能体",
+    "summary_zh": "听说有个开放模型在网页任务上赢了 Opus,打开一看,它只凭一张截图和最近 30 个动作选出下一次点击,再拿真实网站重新训练过。"
+  },
+  {
     "slug": "news-261203-a",
     "title": "Unlimited SVG, 그림을 픽셀 대신 고쳐 쓸 수 있는 SVG 코드로 한 줄씩 다시 써 주는 바이두의 0.5B 활성 모델",
     "date": "2026-12-03",
