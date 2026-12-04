@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261205-a",
+    "title": "Claude의 불변 부분공간 반례, 사람이 다 못 읽는 3,600줄 증명을 Lean이 검사하고 사람은 38줄만 읽게 한 Anthropic의 수학 결과",
+    "date": "2026-12-05",
+    "tags": [
+      "공부노트",
+      "AI",
+      "Claude"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🧮",
+    "summary": "AI가 수십 년 된 수학 문제를 풀었다길래 열어 봤더니, 다섯 쪽 논문보다 그 옆에 붙은 Lean 파일을 어떻게 믿게 만들었는지가 더 재밌었다.",
+    "title_en": "Claude's invariant subspace counterexample: Anthropic's math result where Lean checks a 3,600-line proof and people only read 38 lines",
+    "summary_en": "I heard an AI solved a decades-old math problem, so I opened it up. The more interesting part wasn't the five-page paper but how the Lean files next to it are set up to be trusted.",
+    "title_ja": "Claudeの不変部分空間の反例、人が読み切れない3,600行の証明をLeanがチェックし、人は38行だけ読めばいいようにしたAnthropicの数学成果",
+    "summary_ja": "AIが何十年も前の数学の問題を解いたというので中を見たら、5ページの論文より、横に付いたLeanファイルをどう信じさせているかのほうが面白かった。",
+    "title_zh": "Claude 的不变子空间反例:由 Lean 检查 3,600 行证明、人只需读 38 行的 Anthropic 数学成果",
+    "summary_zh": "听说 AI 解开了一个几十年的数学难题,打开一看,比起五页论文,旁边那组 Lean 文件是怎么让人相信的更有意思。"
+  },
+  {
     "slug": "news-261204-a",
     "title": "MolmoWeb 2, 스크린샷만 보고 한 걸음씩 클릭하다가 실제 웹사이트에서 강화학습까지 한 Ai2의 오픈 웹 에이전트",
     "date": "2026-12-04",

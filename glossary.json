@@ -2271,6 +2271,33 @@
     "网页智能体",
     "LLM 评判"
    ]
+  },
+  {
+   "slug": "news-261205-a",
+   "all": [
+    "Mathlib",
+    "Lean 4"
+   ],
+   "ko": [
+    "증명 보조기",
+    "형식 검증",
+    "불변 부분공간 문제"
+   ],
+   "en": [
+    "proof assistant",
+    "formal verification",
+    "invariant subspace problem"
+   ],
+   "ja": [
+    "証明支援系",
+    "形式検証",
+    "不変部分空間問題"
+   ],
+   "zh": [
+    "证明助手",
+    "形式化验证",
+    "不变子空间问题"
+   ]
   }
  ]
 }

@@ -1127,6 +1127,9 @@
 "net-dns-routing",
 "net-socket"
 ],
+"news-261205-a": [
+"mk-comment-bot"
+],
 "os-concurrency-async": [
 "js-event-loop",
 "news-261109-b",
