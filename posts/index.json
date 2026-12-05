@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261206-a",
+    "title": "Freehand, 셸 하나와 고칠 수 있는 기억, 계기판만 주고 나머지는 모델이 정하게 한 마이크로소프트의 에이전트 하네스",
+    "date": "2026-12-06",
+    "tags": [
+      "공부노트",
+      "AI",
+      "에이전트"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🖐️",
+    "summary": "규칙과 도구를 덜어 낸 하네스가 Codex·Claude Code보다 점수는 높고 돈은 덜 들었다길래 논문과 README를 읽어 봤다.",
+    "title_en": "Freehand: Microsoft's Agent Harness That Gives the Model a Shell, an Editable Memory and a Meter, and Lets It Decide the Rest",
+    "summary_en": "A harness with fewer rules and tools reportedly beat Codex and Claude Code on score and cost, so I read the paper and the README.",
+    "title_ja": "Freehand、シェルひとつと書き換えられる記憶、メーターだけ渡して残りはモデルに決めさせるMicrosoftのエージェントハーネス",
+    "summary_ja": "ルールと道具を減らしたハーネスがCodexやClaude Codeより点数が高くて安かったと聞いて、論文とREADMEを読んでみた。",
+    "title_zh": "Freehand：只给一个 shell、可改的记忆和计量表，其余交给模型决定的微软智能体 harness",
+    "summary_zh": "听说一个减掉规则和工具的 harness 比 Codex、Claude Code 分数更高还更省钱，就去读了论文和 README。"
+  },
+  {
     "slug": "news-261205-a",
     "title": "Claude의 불변 부분공간 반례, 사람이 다 못 읽는 3,600줄 증명을 Lean이 검사하고 사람은 38줄만 읽게 한 Anthropic의 수학 결과",
     "date": "2026-12-05",

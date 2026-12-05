@@ -1,11 +1,13 @@
 {
 "ai-agent-loop": [
+"news-261206-a",
 "ai-map",
 "app-agent-design",
 "ai-context-window",
 "ai-harness"
 ],
 "ai-compaction": [
+"news-261206-a",
 "news-261106-a",
 "news-261105-a",
 "ai-map",
@@ -16,6 +18,7 @@
 "news-repo-2"
 ],
 "ai-context": [
+"news-261206-a",
 "news-261201-a",
 "news-261114-a",
 "cloud-k8s-intro",
@@ -149,6 +152,7 @@
 "ai-graphrag"
 ],
 "ai-harness": [
+"news-261206-a",
 "news-261116-a",
 "news-261111-a",
 "news-261106-b",
@@ -332,6 +336,7 @@
 "ai-map"
 ],
 "ai-session": [
+"news-261206-a",
 "move-folders-without-breaking",
 "agent-orchestration",
 "ai-map",
@@ -612,6 +617,7 @@
 "se-cicd"
 ],
 "cloud-docker": [
+"news-261206-a",
 "js-event-loop",
 "news-261124-a",
 "news-261119-a",
