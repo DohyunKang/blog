@@ -139,6 +139,7 @@
 "app-guardrails"
 ],
 "ai-hallucination": [
+"news-261207-a",
 "news-261106-a",
 "ai-evals",
 "ai-finetuning",
@@ -152,6 +153,7 @@
 "ai-graphrag"
 ],
 "ai-harness": [
+"news-261207-a",
 "news-261206-a",
 "news-261116-a",
 "news-261111-a",
@@ -170,6 +172,7 @@
 "ai-ontology-triple"
 ],
 "ai-llm": [
+"news-261207-a",
 "news-261204-a",
 "news-261120-a",
 "llm-proxy-model-routing",
@@ -336,6 +339,7 @@
 "ai-map"
 ],
 "ai-session": [
+"news-261207-a",
 "news-261206-a",
 "move-folders-without-breaking",
 "agent-orchestration",
@@ -380,6 +384,7 @@
 "news-harness-3"
 ],
 "ai-subagent": [
+"news-261207-a",
 "news-261129-a",
 "news-261125-a",
 "news-261118-a",
@@ -1134,6 +1139,7 @@
 "net-socket"
 ],
 "news-261205-a": [
+"news-261207-a",
 "mk-comment-bot"
 ],
 "os-concurrency-async": [

@@ -2320,6 +2320,29 @@
     "苦涩的教训",
     "上下文自我管理"
    ]
+  },
+  {
+   "slug": "news-261207-a",
+   "all": [
+    "HyProver",
+    "HYM140"
+   ],
+   "ko": [
+    "벤치마크 오염",
+    "중간 추측"
+   ],
+   "en": [
+    "benchmark contamination",
+    "intermediate conjecture"
+   ],
+   "ja": [
+    "ベンチマーク汚染",
+    "中間予想"
+   ],
+   "zh": [
+    "基准污染",
+    "中间猜想"
+   ]
   }
  ]
 }

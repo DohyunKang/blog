@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261207-a",
+    "title": "HyProver와 Hy4, 답이 없는 수학 문제 140개를 풀게 하고 틀렸을 때 틀렸다고 말하는지까지 잰 텐센트의 공개 실험",
+    "date": "2026-12-07",
+    "tags": [
+      "공부노트",
+      "AI",
+      "LLM"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "📐",
+    "summary": "자기 모델이 1등이 아닌 표까지 그대로 올리고 실패한 풀이까지 공개했다길래 글과 코드 문서를 읽어 봤다.",
+    "title_en": "HyProver and Hy4: Tencent's Open Experiment That Gave Models 140 Unsolved Math Problems and Measured Whether They Admit Being Wrong",
+    "summary_en": "They published a chart where their own model isn't first, plus every failed attempt, so I read the post and the code docs.",
+    "title_ja": "HyProverとHy4、答えのない数学の問題140個を解かせて、間違えたときに間違えたと言うかまで測ったTencentの公開実験",
+    "summary_ja": "自社モデルが1位ではない表も、失敗した解答もそのまま公開したと聞いて、記事とコードのドキュメントを読んでみた。",
+    "title_zh": "HyProver 与 Hy4：让模型解 140 道没有答案的数学题，连错了会不会承认都测了的腾讯公开实验",
+    "summary_zh": "听说他们连自家模型不是第一的图表和失败的解答都原样公开了，就去读了文章和代码文档。"
+  },
+  {
     "slug": "news-261206-a",
     "title": "Freehand, 셸 하나와 고칠 수 있는 기억, 계기판만 주고 나머지는 모델이 정하게 한 마이크로소프트의 에이전트 하네스",
     "date": "2026-12-06",
