@@ -18,6 +18,7 @@
 "news-repo-2"
 ],
 "ai-context": [
+"news-261209-a",
 "news-261208-a",
 "news-261206-a",
 "news-261201-a",
@@ -353,6 +354,7 @@
 "claude-tokens"
 ],
 "ai-skills": [
+"news-261209-a",
 "news-261126-a",
 "news-261124-a",
 "news-261123-a",
@@ -386,6 +388,7 @@
 "news-harness-3"
 ],
 "ai-subagent": [
+"news-261209-a",
 "news-261207-a",
 "news-261129-a",
 "news-261125-a",
@@ -1163,6 +1166,7 @@
 "ca-io-bus"
 ],
 "os-filesystem": [
+"news-261209-a",
 "ai-skills",
 "cloud-docker",
 "ai-mcp",

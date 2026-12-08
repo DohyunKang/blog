@@ -2363,6 +2363,25 @@
     "专家流式加载",
     "内核自动调优"
    ]
+  },
+  {
+   "slug": "news-261209-a",
+   "all": [
+    "icm-architect",
+    "Interpretable Context Methodology"
+   ],
+   "ko": [
+    "워크 테스트"
+   ],
+   "en": [
+    "walk test"
+   ],
+   "ja": [
+    "ウォークテスト"
+   ],
+   "zh": [
+    "走查测试"
+   ]
   }
  ]
 }

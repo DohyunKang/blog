@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261209-a",
+    "title": "icm-architect, 번호 붙은 폴더와 CONTEXT.md만으로 에이전트 하나가 여러 단계 일을 순서대로 하게 만드는 스킬",
+    "date": "2026-12-09",
+    "tags": [
+      "공부노트",
+      "AI",
+      "에이전트"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "📁",
+    "summary": "멀티에이전트 프레임워크를 폴더로 대체했다길래 스킬 문서와 바탕 논문을 읽어 봤다.",
+    "title_en": "icm-architect: A Skill That Lets One Agent Work Through a Multi-Step Job in Order Using Nothing but Numbered Folders and CONTEXT.md",
+    "summary_en": "People said it replaced a multi-agent framework with folders, so I read the skill docs and the paper behind it.",
+    "title_ja": "icm-architect、番号付きフォルダとCONTEXT.mdだけで、一つのエージェントに複数ステップの仕事を順番にこなさせるスキル",
+    "summary_ja": "マルチエージェントのフレームワークをフォルダで置き換えたと聞いて、スキルの文書と元の論文を読んでみた。",
+    "title_zh": "icm-architect：只靠带编号的文件夹和 CONTEXT.md，让一个智能体按顺序完成多步骤工作的技能",
+    "summary_zh": "听说它用文件夹替代了多智能体框架，就去读了技能文档和背后的论文。"
+  },
+  {
     "slug": "news-261208-a",
     "title": "Magnitude, 쓰는 전문가만 GPU에 두고 나머지는 RAM과 SSD에서 미리 끌어올려 큰 MoE 모델을 내 컴퓨터에서 돌리는 추론 엔진",
     "date": "2026-12-08",
