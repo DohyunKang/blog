@@ -18,6 +18,7 @@
 "news-repo-2"
 ],
 "ai-context": [
+"news-261208-a",
 "news-261206-a",
 "news-261201-a",
 "news-261114-a",
@@ -294,6 +295,7 @@
 "claude-tokens"
 ],
 "ai-quantization": [
+"news-261208-a",
 "news-261130-a",
 "news-261129-a",
 "news-261128-a",
@@ -597,6 +599,7 @@
 "os-process-thread"
 ],
 "ca-memory-hierarchy": [
+"news-261208-a",
 "os-scheduling"
 ],
 "cloud-aws-core": [
@@ -718,6 +721,7 @@
 "cs-map"
 ],
 "cs-os": [
+"news-261208-a",
 "concepts-from-automation-app",
 "news-261111-a",
 "cs-map",
@@ -972,6 +976,7 @@
 "ai-generative"
 ],
 "ml-inference": [
+"news-261208-a",
 "news-261202-a",
 "news-261201-a",
 "news-261129-a",
@@ -987,6 +992,7 @@
 "news-repo-3"
 ],
 "ml-local-models": [
+"news-261208-a",
 "news-261128-a",
 "news-261127-a",
 "same-button-different-result",

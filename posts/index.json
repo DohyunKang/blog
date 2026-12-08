@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261208-a",
+    "title": "Magnitude, 쓰는 전문가만 GPU에 두고 나머지는 RAM과 SSD에서 미리 끌어올려 큰 MoE 모델을 내 컴퓨터에서 돌리는 추론 엔진",
+    "date": "2026-12-08",
+    "tags": [
+      "공부노트",
+      "AI",
+      "로컬모델"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🧱",
+    "summary": "그래픽카드가 작아도 수백 B짜리 모델이 돈다길래 README와 벤치마크, 설계 문서를 읽어 봤다.",
+    "title_en": "Magnitude: An Inference Engine That Keeps Only the Experts in Use on the GPU and Prefetches the Rest from RAM and SSD to Run Big MoE Models on Your Own Computer",
+    "summary_en": "People said it runs models with hundreds of billions of parameters even on a small graphics card, so I read the README, the benchmarks and the design docs.",
+    "title_ja": "Magnitude、使うエキスパートだけGPUに置き、残りはRAMとSSDから先読みして大きなMoEモデルを自分のパソコンで動かす推論エンジン",
+    "summary_ja": "小さいグラボでも数百Bのモデルが動くと聞いて、READMEとベンチマーク、設計ドキュメントを読んでみた。",
+    "title_zh": "Magnitude：只把要用的专家放在 GPU 上，其余从内存和 SSD 预取，在自己电脑上跑大型 MoE 模型的推理引擎",
+    "summary_zh": "听说显卡再小也能跑几百 B 的模型，就去读了 README、基准和设计文档。"
+  },
+  {
     "slug": "news-261207-a",
     "title": "HyProver와 Hy4, 답이 없는 수학 문제 140개를 풀게 하고 틀렸을 때 틀렸다고 말하는지까지 잰 텐센트의 공개 실험",
     "date": "2026-12-07",
