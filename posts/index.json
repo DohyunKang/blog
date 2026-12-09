@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261210-a",
+    "title": "Hindsight, 겪은 일과 판단을 따로 담고 검색 네 개를 동시에 돌려 꺼내는 AI 에이전트용 장기 기억",
+    "date": "2026-12-10",
+    "tags": [
+      "공부노트",
+      "AI",
+      "에이전트"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🧠",
+    "summary": "기억만 하는 게 아니라 배우는 에이전트 메모리라길래 README와 논문을 읽어 봤다.",
+    "title_en": "Hindsight: Long-Term Memory for AI Agents That Keeps Experiences and Judgments Apart and Runs Four Searches at Once to Recall Them",
+    "summary_en": "It calls itself agent memory that learns rather than just remembers, so I read the README and the paper.",
+    "title_ja": "Hindsight、経験と判断を分けて持ち、四つの検索を同時に回して取り出すAIエージェント用の長期記憶",
+    "summary_ja": "覚えるだけでなく学ぶエージェントメモリだというので、READMEと論文を読んでみた。",
+    "title_zh": "Hindsight:把经历和判断分开存放、同时跑四种检索来取出的 AI 智能体长期记忆",
+    "summary_zh": "它说自己是不只会记、还会学习的智能体记忆,我就去读了 README 和论文。"
+  },
+  {
     "slug": "news-261209-a",
     "title": "icm-architect, 번호 붙은 폴더와 CONTEXT.md만으로 에이전트 하나가 여러 단계 일을 순서대로 하게 만드는 스킬",
     "date": "2026-12-09",

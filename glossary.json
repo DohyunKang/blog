@@ -2382,6 +2382,25 @@
    "zh": [
     "走查测试"
    ]
+  },
+  {
+   "slug": "news-261210-a",
+   "all": [
+    "LongMemEval",
+    "Reciprocal Rank Fusion"
+   ],
+   "ko": [
+    "에이전트 메모리"
+   ],
+   "en": [
+    "agent memory"
+   ],
+   "ja": [
+    "エージェントメモリ"
+   ],
+   "zh": [
+    "智能体记忆"
+   ]
   }
  ]
 }

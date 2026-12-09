@@ -74,6 +74,7 @@
 "llm-proxy-model-routing"
 ],
 "ai-embedding": [
+"news-261210-a",
 "news-261129-a",
 "news-261119-a",
 "news-261114-a",
@@ -174,6 +175,7 @@
 "ai-ontology-triple"
 ],
 "ai-llm": [
+"news-261210-a",
 "news-261207-a",
 "news-261204-a",
 "news-261120-a",
@@ -314,6 +316,7 @@
 "ai-graph-db"
 ],
 "ai-rag": [
+"news-261210-a",
 "news-261120-a",
 "news-261112-a",
 "news-261109-b",
@@ -881,6 +884,7 @@
 "net-tcp-udp"
 ],
 "db-vector": [
+"news-261210-a",
 "db-map",
 "app-rag-build",
 "ai-embedding",
