@@ -2401,6 +2401,25 @@
    "zh": [
     "智能体记忆"
    ]
+  },
+  {
+   "slug": "news-261211-a",
+   "all": [
+    "MiniMax Code",
+    "Programmatic Tool Calling"
+   ],
+   "ko": [
+    "프로그래밍 방식 도구 호출"
+   ],
+   "en": [
+    "programmatic tool calling"
+   ],
+   "ja": [
+    "プログラム的ツール呼び出し"
+   ],
+   "zh": [
+    "程序化工具调用"
+   ]
   }
  ]
 }

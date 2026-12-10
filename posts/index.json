@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261211-a",
+    "title": "MiniMax Code, 같은 모델로 토큰을 절반 넘게 덜 쓰게 하려고 도구 설명을 숨기고 캐시가 안 깨지게 설계한 오픈소스 코딩 하네스",
+    "date": "2026-12-11",
+    "tags": [
+      "공부노트",
+      "AI",
+      "에이전트"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🧰",
+    "summary": "같은 모델인데 하네스만 바꿔도 토큰이 세 배 차이 난다길래 README와 기술 보고서를 읽어 봤다.",
+    "title_en": "MiniMax Code: An Open-Source Coding Harness That Hides Tool Descriptions and Keeps the Cache Intact to Use Less Than Half the Tokens on the Same Model",
+    "summary_en": "It claims that just swapping the harness on the same model changes token use by up to three times, so I read the README and the technical report.",
+    "title_ja": "MiniMax Code、同じモデルでトークンを半分以下にするためにツールの説明を隠し、キャッシュが壊れないよう設計したオープンソースのコーディングハーネス",
+    "summary_ja": "同じモデルでもハーネスを替えるだけでトークンが三倍違うというので、READMEと技術レポートを読んでみた。",
+    "title_zh": "MiniMax Code:为了让同一个模型少用一半以上 token,把工具说明藏起来、让缓存不被打破的开源编程 harness",
+    "summary_zh": "它说同一个模型只换 harness,token 用量就能差三倍,我就去读了 README 和技术报告。"
+  },
+  {
     "slug": "news-261210-a",
     "title": "Hindsight, 겪은 일과 판단을 따로 담고 검색 네 개를 동시에 돌려 꺼내는 AI 에이전트용 장기 기억",
     "date": "2026-12-10",

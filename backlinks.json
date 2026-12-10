@@ -7,6 +7,7 @@
 "ai-harness"
 ],
 "ai-compaction": [
+"news-261211-a",
 "news-261206-a",
 "news-261106-a",
 "news-261105-a",
@@ -18,6 +19,7 @@
 "news-repo-2"
 ],
 "ai-context": [
+"news-261211-a",
 "news-261209-a",
 "news-261208-a",
 "news-261206-a",
@@ -156,6 +158,7 @@
 "ai-graphrag"
 ],
 "ai-harness": [
+"news-261211-a",
 "news-261207-a",
 "news-261206-a",
 "news-261116-a",
@@ -243,6 +246,7 @@
 "ai-knowledge-graph"
 ],
 "ai-mcp": [
+"news-261211-a",
 "news-261125-a",
 "news-261124-a",
 "news-261123-a",
@@ -289,6 +293,7 @@
 "ai-context"
 ],
 "ai-prompt-caching": [
+"news-261211-a",
 "ai-cost-routing",
 "ai-map",
 "app-cost",
@@ -357,6 +362,7 @@
 "claude-tokens"
 ],
 "ai-skills": [
+"news-261211-a",
 "news-261209-a",
 "news-261126-a",
 "news-261124-a",
@@ -412,6 +418,7 @@
 "news-repo-2"
 ],
 "ai-tool-use": [
+"news-261211-a",
 "news-261204-a",
 "news-261128-a",
 "news-261125-a",
