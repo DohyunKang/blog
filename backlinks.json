@@ -276,6 +276,7 @@
 "news-repo-3"
 ],
 "ai-multimodal": [
+"news-261212-a",
 "news-261204-a",
 "news-261203-a",
 "news-261130-a",
@@ -303,6 +304,7 @@
 "claude-tokens"
 ],
 "ai-quantization": [
+"news-261212-a",
 "news-261208-a",
 "news-261130-a",
 "news-261129-a",
@@ -990,6 +992,7 @@
 "ai-generative"
 ],
 "ml-inference": [
+"news-261212-a",
 "news-261208-a",
 "news-261202-a",
 "news-261201-a",
@@ -1006,6 +1009,7 @@
 "news-repo-3"
 ],
 "ml-local-models": [
+"news-261212-a",
 "news-261208-a",
 "news-261128-a",
 "news-261127-a",
@@ -1025,6 +1029,7 @@
 "news-repo-3"
 ],
 "ml-neural-net": [
+"news-261212-a",
 "news-261127-a",
 "ai-quantization",
 "ml-map",
@@ -1157,6 +1162,9 @@
 "net-http",
 "net-dns-routing",
 "net-socket"
+],
+"news-261201-a": [
+"news-261212-a"
 ],
 "news-261205-a": [
 "news-261207-a",

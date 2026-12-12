@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261212-a",
+    "title": "Qwen4-35B-A3B, 35B 중 3B만 계산하고 앞 두세 토큰 조합은 큰 표에서 찾아 쓰는 알리바바의 100만 토큰 오픈 모델",
+    "date": "2026-12-12",
+    "tags": [
+      "공부노트",
+      "AI",
+      "로컬모델"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🧮",
+    "summary": "일주일 내내 타임라인에 보이길래 모델 카드랑 Hugging Face 소개 글을 읽어 봤다.",
+    "title_en": "Qwen4-35B-A3B: Alibaba's 1M-Token Open Model That Computes Only 3B of Its 35B and Looks Up Two- and Three-Token Combinations in a Big Table",
+    "summary_en": "It was on my timeline all week, so I read the model card and the Hugging Face announcement.",
+    "title_ja": "Qwen4-35B-A3B、35Bのうち3Bだけ計算し、直前2〜3トークンの組み合わせは大きな表から引いて使うアリババの100万トークンのオープンモデル",
+    "summary_ja": "一週間ずっとタイムラインに出てくるので、モデルカードとHugging Faceの紹介記事を読んでみた。",
+    "title_zh": "Qwen4-35B-A3B:35B 里只算 3B、前两三个 token 的组合从大表里查的阿里巴巴百万 token 开放模型",
+    "summary_zh": "一整周都在时间线上看到它,我就去读了模型卡和 Hugging Face 的介绍文章。"
+  },
+  {
     "slug": "news-261211-a",
     "title": "MiniMax Code, 같은 모델로 토큰을 절반 넘게 덜 쓰게 하려고 도구 설명을 숨기고 캐시가 안 깨지게 설계한 오픈소스 코딩 하네스",
     "date": "2026-12-11",
