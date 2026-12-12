@@ -2448,6 +2448,29 @@
     "多 token 预测",
     "残差流"
    ]
+  },
+  {
+   "slug": "news-261213-a",
+   "all": [
+    "GPT-6.3 Astra"
+   ],
+   "ko": [
+    "지속 추론",
+    "지속 모드"
+   ],
+   "en": [
+    "persistent reasoning",
+    "persistent mode",
+    "mid-turn steering"
+   ],
+   "ja": [
+    "持続推論",
+    "持続モード"
+   ],
+   "zh": [
+    "持续推理",
+    "持续模式"
+   ]
   }
  ]
 }
