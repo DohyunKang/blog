@@ -2471,6 +2471,30 @@
     "持续推理",
     "持续模式"
    ]
+  },
+  {
+   "slug": "news-261214-a",
+   "all": [
+    "Nano Banana 3",
+    "C2PA"
+   ],
+   "ko": [
+    "레이어드 SVG",
+    "SynthID 워터마크"
+   ],
+   "en": [
+    "layered SVG",
+    "layered SVGs",
+    "SynthID watermark"
+   ],
+   "ja": [
+    "レイヤードSVG",
+    "SynthIDの透かし"
+   ],
+   "zh": [
+    "分层 SVG",
+    "SynthID 水印"
+   ]
   }
  ]
 }

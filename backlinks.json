@@ -341,6 +341,7 @@
 "ai-graphrag"
 ],
 "ai-reasoning": [
+"news-261214-a",
 "news-261213-a",
 "news-261127-a",
 "ai-map",
@@ -1168,6 +1169,9 @@
 "net-http",
 "net-dns-routing",
 "net-socket"
+],
+"news-261130-a": [
+"news-261214-a"
 ],
 "news-261201-a": [
 "news-261212-a"

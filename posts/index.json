@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261214-a",
+    "title": "Nano Banana 3, 다 그린 이미지를 배경판 한 장과 투명 레이어 몇 장으로 다시 뜯어 주고 글자는 SVG로 살려 두는 구글의 이미지 모델",
+    "date": "2026-12-14",
+    "tags": [
+      "공부노트",
+      "AI",
+      "AI 모델"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🍌",
+    "summary": "일주일 내내 타임라인에 바나나 그림이 돌아서, 레이어 기능 문서까지 열어 봤다.",
+    "title_en": "Nano Banana 3: Google's Image Model That Takes a Finished Image Apart into a Background Plate and a Few Transparent Layers, and Keeps the Text Alive as SVG",
+    "summary_en": "Banana pictures were all over my timeline for a week, so I went as far as opening the docs for the layer feature.",
+    "title_ja": "Nano Banana 3、描き終わった画像を背景プレート1枚と透明レイヤー数枚にばらし直し、文字はSVGで生かしておくGoogleの画像モデル",
+    "summary_ja": "一週間ずっとタイムラインにバナナの絵が流れていたので、レイヤー機能のドキュメントまで開いてみた。",
+    "title_zh": "Nano Banana 3:把画好的图重新拆成一张背景板和几张透明图层、文字用 SVG 保留下来的谷歌图像模型",
+    "summary_zh": "一整周时间线上都在刷香蕉图,我干脆把图层功能的文档也翻开看了。"
+  },
+  {
     "slug": "news-261213-a",
     "title": "GPT-6.3 Astra, 시계 도구와 24시간 마감을 받아 요청 하나를 몇 시간씩 붙잡고 소리·영상은 직접 듣는 OpenAI의 새 플래그십 모델",
     "date": "2026-12-13",
