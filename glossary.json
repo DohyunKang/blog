@@ -2495,6 +2495,27 @@
     "分层 SVG",
     "SynthID 水印"
    ]
+  },
+  {
+   "slug": "news-261215-a",
+   "all": [
+    "DeepSeek-V4.1-Flash-1214",
+    "CSA2",
+    "Hyper-Connections"
+   ],
+   "ko": [
+    "병렬 도구 호출"
+   ],
+   "en": [
+    "parallel tool calling",
+    "parallel tool calls"
+   ],
+   "ja": [
+    "並列ツール呼び出し"
+   ],
+   "zh": [
+    "并行工具调用"
+   ]
   }
  ]
 }

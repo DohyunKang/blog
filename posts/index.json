@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261215-a",
+    "title": "DeepSeek-V4.1-Flash-1214, 서로 상관없는 도구 호출을 한꺼번에 내서 기다림을 줄이고 KV 캐시는 몇 개 층이 만든 걸 나눠 쓰는 딥시크의 오픈 웨이트 모델",
+    "date": "2026-12-15",
+    "tags": [
+      "공부노트",
+      "AI",
+      "LLM"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🐋",
+    "summary": "어젯밤 딥시크가 Flash 모델을 또 바꿨다길래, 발표문이랑 9월 기술 보고서까지 같이 펴 놓고 읽었다.",
+    "title_en": "DeepSeek-V4.1-Flash-1214: DeepSeek's Open-Weight Model That Sends Unrelated Tool Calls at Once to Cut the Waiting, and Shares a KV Cache Built by Only a Few Layers",
+    "summary_en": "DeepSeek swapped out its Flash model again last night, so I read the announcement with the September technical report open next to it.",
+    "title_ja": "DeepSeek-V4.1-Flash-1214、互いに関係ないツール呼び出しを一度に出して待ちを減らし、KVキャッシュは数層が作ったものを共有するDeepSeekのオープンウェイトモデル",
+    "summary_ja": "昨夜DeepSeekがFlashモデルをまた入れ替えたというので、発表文と9月の技術レポートを並べて読んでみた。",
+    "title_zh": "DeepSeek-V4.1-Flash-1214:把互不相关的工具调用一次发出去少等几回、KV 缓存只由几层生成大家共用的 DeepSeek 开放权重模型",
+    "summary_zh": "昨晚 DeepSeek 又把 Flash 模型换了,我把公告和 9 月的技术报告摆在一起读了一遍。"
+  },
+  {
     "slug": "news-261214-a",
     "title": "Nano Banana 3, 다 그린 이미지를 배경판 한 장과 투명 레이어 몇 장으로 다시 뜯어 주고 글자는 SVG로 살려 두는 구글의 이미지 모델",
     "date": "2026-12-14",

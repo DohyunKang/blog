@@ -20,6 +20,7 @@
 "news-repo-2"
 ],
 "ai-context": [
+"news-261215-a",
 "news-261213-a",
 "news-261211-a",
 "news-261209-a",
@@ -160,6 +161,7 @@
 "ai-graphrag"
 ],
 "ai-harness": [
+"news-261215-a",
 "news-261211-a",
 "news-261207-a",
 "news-261206-a",
@@ -425,6 +427,7 @@
 "news-repo-2"
 ],
 "ai-tool-use": [
+"news-261215-a",
 "news-261211-a",
 "news-261204-a",
 "news-261128-a",
@@ -997,6 +1000,7 @@
 "ai-generative"
 ],
 "ml-inference": [
+"news-261215-a",
 "news-261212-a",
 "news-261208-a",
 "news-261202-a",
@@ -1048,6 +1052,7 @@
 "bd-supervised"
 ],
 "ml-pretraining": [
+"news-261215-a",
 "news-261203-a",
 "ai-finetuning",
 "ml-map",
@@ -1174,11 +1179,18 @@
 "news-261214-a"
 ],
 "news-261201-a": [
+"news-261215-a",
 "news-261212-a"
+],
+"news-261202-a": [
+"news-261215-a"
 ],
 "news-261205-a": [
 "news-261207-a",
 "mk-comment-bot"
+],
+"news-261212-a": [
+"news-261215-a"
 ],
 "os-concurrency-async": [
 "js-event-loop",
