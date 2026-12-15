@@ -565,6 +565,7 @@
 "os-process-thread"
 ],
 "be-auth": [
+"webhook-bearer-data-retention",
 "cli-device-code-login",
 "concepts-from-automation-app",
 "be-map",
@@ -693,6 +694,7 @@
 "ai-observability"
 ],
 "cloud-secrets": [
+"webhook-bearer-data-retention",
 "cloud-aws-core",
 "llm-proxy-model-routing",
 "scoped-secret-keys",
@@ -1387,5 +1389,12 @@
 "sec-map",
 "mk-comment-bot",
 "claude-skills"
+],
+"webhook-bearer-data-retention": [
+"cloud-serverless",
+"sec-keys",
+"mk-comment-bot",
+"mk-dashboard",
+"ai-mcp"
 ]
 }

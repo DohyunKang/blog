@@ -2516,6 +2516,37 @@
    "zh": [
     "并行工具调用"
    ]
+  },
+  {
+   "slug": "webhook-bearer-data-retention",
+   "all": [
+    "Bearer"
+   ],
+   "ko": [
+    "웹훅",
+    "베어러 토큰",
+    "데이터 보관 정책",
+    "무보존"
+   ],
+   "en": [
+    "webhook",
+    "webhooks",
+    "bearer token",
+    "bearer tokens",
+    "data retention",
+    "zero data retention"
+   ],
+   "ja": [
+    "ウェブフック",
+    "ベアラートークン",
+    "データ保持"
+   ],
+   "zh": [
+    "Webhook",
+    "持有者令牌",
+    "数据保留",
+    "零数据保留"
+   ]
   }
  ]
 }

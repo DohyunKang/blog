@@ -1,5 +1,24 @@
 [
   {
+    "slug": "webhook-bearer-data-retention",
+    "title": "AI 비서한테 뭘 할 수 있는지 물어보다가: 헤더 토큰, 웹훅, 데이터 보관",
+    "date": "2026-12-15",
+    "tags": [
+      "공부노트",
+      "백엔드",
+      "보안"
+    ],
+    "series": "프로젝트에서 나온 개념",
+    "emoji": "🪝",
+    "summary": "AI 비서가 어디까지 되는지 하나씩 물어봤는데, 질문이 거의 다 백엔드 기본기였다.",
+    "title_en": "Asking an AI Assistant What It Can Do: Header Tokens, Webhooks, Data Retention",
+    "summary_en": "I asked an AI assistant what it could do, one question at a time, and almost every question turned out to be backend basics.",
+    "title_ja": "AI アシスタントに何ができるか聞いてみたら：ヘッダートークン、ウェブフック、データ保持",
+    "summary_ja": "AI アシスタントにどこまでできるかひとつずつ聞いたら、質問のほとんどがバックエンドの基本だった。",
+    "title_zh": "问 AI 助手能做什么时想到的：请求头令牌、Webhook、数据保留",
+    "summary_zh": "把 AI 助手能做到哪一步一条条问下来，发现问题几乎都是后端基础。"
+  },
+  {
     "slug": "news-261215-a",
     "title": "DeepSeek-V4.1-Flash-1214, 서로 상관없는 도구 호출을 한꺼번에 내서 기다림을 줄이고 KV 캐시는 몇 개 층이 만든 걸 나눠 쓰는 딥시크의 오픈 웨이트 모델",
     "date": "2026-12-15",
