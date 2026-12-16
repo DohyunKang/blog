@@ -2566,6 +2566,31 @@
    "zh": [
     "电脑操作"
    ]
+  },
+  {
+   "slug": "news-261217-a",
+   "all": [
+    "Gemini Titanium",
+    "Fairwind Beacon"
+   ],
+   "ko": [
+    "제로데이",
+    "이중 용도"
+   ],
+   "en": [
+    "zero-day",
+    "zero-days",
+    "dual-use"
+   ],
+   "ja": [
+    "ゼロデイ",
+    "デュアルユース"
+   ],
+   "zh": [
+    "零日漏洞",
+    "零日",
+    "两用"
+   ]
   }
  ]
 }

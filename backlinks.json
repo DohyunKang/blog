@@ -20,6 +20,7 @@
 "news-repo-2"
 ],
 "ai-context": [
+"news-261217-a",
 "news-261215-a",
 "news-261213-a",
 "news-261211-a",
@@ -162,6 +163,7 @@
 "ai-graphrag"
 ],
 "ai-harness": [
+"news-261217-a",
 "news-261216-a",
 "news-261215-a",
 "news-261211-a",
@@ -310,6 +312,7 @@
 "claude-tokens"
 ],
 "ai-quantization": [
+"news-261217-a",
 "news-261212-a",
 "news-261208-a",
 "news-261130-a",
@@ -429,6 +432,7 @@
 "news-repo-2"
 ],
 "ai-tool-use": [
+"news-261217-a",
 "news-261215-a",
 "news-261211-a",
 "news-261204-a",
@@ -1392,6 +1396,7 @@
 "bd-collection-storage"
 ],
 "sec-prompt-injection": [
+"news-261217-a",
 "ai-guardrails",
 "sec-map",
 "mk-comment-bot",

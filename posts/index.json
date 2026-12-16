@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261217-a",
+    "title": "Gemini Titanium, 취약점을 찾고 진짜 뚫리는지 확인한 뒤 패치까지 쓰지만 심사받은 곳만 쓸 수 있게 한 구글의 보안 전용 모델",
+    "date": "2026-12-17",
+    "tags": [
+      "공부노트",
+      "AI",
+      "보안"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🛡️",
+    "summary": "구글이 보안 일만 하는 모델을 내놓고 아무나 못 쓰게 했다길래, 발표문이랑 접근 프로그램 안내까지 같이 읽어 봤다.",
+    "title_en": "Gemini Titanium: Google's Security-Only Model That Finds Vulnerabilities, Checks Whether They Really Break, and Writes the Patch, but Only Vetted Organizations Can Use It",
+    "summary_en": "Google released a model that only does security work and won't let just anyone use it, so I read the announcement along with the access program page.",
+    "title_ja": "Gemini Titanium、脆弱性を見つけて本当に破れるか確かめてからパッチまで書くが、審査を通ったところだけが使えるGoogleのセキュリティ専用モデル",
+    "summary_ja": "Googleがセキュリティの仕事だけをするモデルを出して誰でもは使えないようにしたというので、発表文とアクセスプログラムの案内まで一緒に読んでみた。",
+    "title_zh": "Gemini Titanium:会找漏洞、确认是否真能打穿再写补丁,但只给通过审核的机构用的谷歌安全专用模型",
+    "summary_zh": "听说谷歌出了一个只做安全工作的模型,还不让谁都用,我把公告和访问计划的介绍页一起读了一遍。"
+  },
+  {
     "slug": "news-261216-a",
     "title": "Skydive, 스크린샷을 한 장씩 주고받던 걸 화면 영상과 목소리를 그대로 흘려보내는 걸로 바꿔서 말하는 도중에도 맥을 대신 만지는 OpenAI의 컴퓨터 사용 기능",
     "date": "2026-12-16",
