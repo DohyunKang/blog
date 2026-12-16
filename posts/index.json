@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261216-a",
+    "title": "Skydive, 스크린샷을 한 장씩 주고받던 걸 화면 영상과 목소리를 그대로 흘려보내는 걸로 바꿔서 말하는 도중에도 맥을 대신 만지는 OpenAI의 컴퓨터 사용 기능",
+    "date": "2026-12-16",
+    "tags": [
+      "공부노트",
+      "AI",
+      "에이전트"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🪂",
+    "summary": "OpenAI가 말로 시키면 맥을 대신 만지는 기능을 냈다길래, 발표문이랑 시스템 카드 부록까지 같이 읽어 봤다.",
+    "title_en": "Skydive: OpenAI's Computer Use Feature That Swaps Screenshot-by-Screenshot Exchanges for a Live Stream of Screen Video and Voice, Operating Your Mac Even While You're Still Talking",
+    "summary_en": "OpenAI released a feature that runs your Mac when you just tell it to, so I read the announcement along with the system card appendix.",
+    "title_ja": "Skydive、スクショを1枚ずつやり取りしていたのを画面映像と声をそのまま流す形に変えて、話している途中でもMacを代わりに操作するOpenAIのコンピューター操作機能",
+    "summary_ja": "OpenAIが声で頼むとMacを代わりに操作する機能を出したというので、発表文とシステムカードの付録まで一緒に読んでみた。",
+    "title_zh": "Skydive:把一张张来回传截图换成直接传屏幕视频和声音,你话还没说完就替你操作 Mac 的 OpenAI 电脑操作功能",
+    "summary_zh": "听说 OpenAI 出了一个说一句就替你操作 Mac 的功能,我把公告和系统卡附录一起读了一遍。"
+  },
+  {
     "slug": "webhook-bearer-data-retention",
     "title": "AI 비서한테 뭘 할 수 있는지 물어보다가: 헤더 토큰, 웹훅, 데이터 보관",
     "date": "2026-12-15",
