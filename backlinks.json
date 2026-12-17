@@ -63,6 +63,7 @@
 "ai-graphrag"
 ],
 "ai-context-window": [
+"news-261218-a",
 "news-261127-a",
 "agent-orchestration",
 "ai-map",
@@ -312,6 +313,7 @@
 "claude-tokens"
 ],
 "ai-quantization": [
+"news-261218-a",
 "news-261217-a",
 "news-261212-a",
 "news-261208-a",
@@ -348,6 +350,7 @@
 "ai-graphrag"
 ],
 "ai-reasoning": [
+"news-261218-a",
 "news-261214-a",
 "news-261213-a",
 "news-261127-a",
@@ -410,6 +413,7 @@
 "news-harness-3"
 ],
 "ai-subagent": [
+"news-261218-a",
 "news-261213-a",
 "news-261209-a",
 "news-261207-a",
@@ -432,6 +436,7 @@
 "news-repo-2"
 ],
 "ai-tool-use": [
+"news-261218-a",
 "news-261217-a",
 "news-261215-a",
 "news-261211-a",
@@ -1008,6 +1013,7 @@
 "ai-generative"
 ],
 "ml-inference": [
+"news-261218-a",
 "news-261215-a",
 "news-261212-a",
 "news-261208-a",
@@ -1070,6 +1076,7 @@
 "ai-llm"
 ],
 "ml-transformer": [
+"news-261218-a",
 "news-261202-a",
 "news-261201-a",
 "news-261130-a",
@@ -1238,6 +1245,7 @@
 "ca-memory-hierarchy"
 ],
 "os-process-thread": [
+"news-261218-a",
 "os-concurrency-async",
 "js-event-loop",
 "news-261125-a",

@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261218-a",
+    "title": "raven-1, 500만 토큰짜리 에이전트 실행 기록을 70M 모델로 먼저 추려 450분의 1 비용으로 채점하는 LangChain의 궤적 모델",
+    "date": "2026-12-18",
+    "tags": [
+      "공부노트",
+      "AI",
+      "에이전트"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🔍",
+    "summary": "LangChain이 채팅 말고 에이전트 실행 기록만 채점하는 전용 모델을 냈다길래, 발표문이랑 내부 구조 글까지 같이 읽어 봤다.",
+    "title_en": "raven-1: LangChain's Trajectory Model That Filters 5M-Token Agent Logs With a 70M Model and Evaluates Them at 450x Lower Cost",
+    "summary_en": "LangChain released a model that doesn't chat and only grades agent execution logs, so I read the announcement along with their technical breakdown.",
+    "title_ja": "raven-1、500万トークンのエージェント履歴を70Mモデルで先に絞り450分の1のコストで採点するLangChainの軌跡モデル",
+    "summary_ja": "LangChainがチャットではなくエージェントの実行履歴だけを採点する専用モデルを出したというので、発表文と内部構造の記事まで一緒に読んでみた。",
+    "title_zh": "raven-1:先用70M小模型筛选500万token智能体日志,以1/450成本评分的LangChain轨迹模型",
+    "summary_zh": "听说LangChain出了一个不聊天、专门给智能体运行记录打分的模型,我把公告和技术架构文一起读了一遍。"
+  },
+  {
     "slug": "news-261217-a",
     "title": "Gemini Titanium, 취약점을 찾고 진짜 뚫리는지 확인한 뒤 패치까지 쓰지만 심사받은 곳만 쓸 수 있게 한 구글의 보안 전용 모델",
     "date": "2026-12-17",
