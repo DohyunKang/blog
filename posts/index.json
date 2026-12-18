@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261219-a",
+    "title": "Muse Glimmer 1.5, 30B 밀집 모델에 4비트 양자화와 투기적 디코딩을 묶어 32GB 램에서 100만 토큰 에이전트를 돌리는 메타의 오픈 모델",
+    "date": "2026-12-19",
+    "tags": [
+      "공부노트",
+      "AI",
+      "로컬모델"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "💻",
+    "summary": "메타가 30B 오픈 웨이트 모델과 전용 로컬 추론 엔진 muse-inference를 함께 공개했길래, 공식 발표문을 읽어 봤다.",
+    "title_en": "Muse Glimmer 1.5: Meta's 30B Open Dense Model That Runs 1M-Token Agents in 32GB RAM With 4-Bit Quantization and Speculative Decoding",
+    "summary_en": "Meta released a 30B open-weight model alongside its dedicated local inference engine muse-inference, so I read the official announcement.",
+    "title_ja": "Muse Glimmer 1.5、30B密モデルに4ビット量子化と投機的デコーディングを組み合わせて32GB RAMで100万トークンエージェントを動かすMetaのオープンモデル",
+    "summary_ja": "Metaが30Bオープンウェイトモデルと専用ローカル推論エンジンmuse-inferenceを同時公開したというので、公式発表文を読んでみた。",
+    "title_zh": "Muse Glimmer 1.5：Meta将30B稠密模型与4位量化、投机解码结合，在32GB内存中跑通百万token智能体的开源模型",
+    "summary_zh": "Meta同步发布了30B开放权重模型和本地推理引擎muse-inference，我把官方公告读了一遍。"
+  },
+  {
     "slug": "news-261218-a",
     "title": "raven-1, 500만 토큰짜리 에이전트 실행 기록을 70M 모델로 먼저 추려 450분의 1 비용으로 채점하는 LangChain의 궤적 모델",
     "date": "2026-12-18",

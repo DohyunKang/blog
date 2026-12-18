@@ -20,6 +20,7 @@
 "news-repo-2"
 ],
 "ai-context": [
+"news-261219-a",
 "news-261217-a",
 "news-261215-a",
 "news-261213-a",
@@ -63,6 +64,7 @@
 "ai-graphrag"
 ],
 "ai-context-window": [
+"news-261219-a",
 "news-261218-a",
 "news-261127-a",
 "agent-orchestration",
@@ -150,6 +152,7 @@
 "app-guardrails"
 ],
 "ai-hallucination": [
+"news-261219-a",
 "news-261207-a",
 "news-261106-a",
 "ai-evals",
@@ -285,6 +288,7 @@
 "news-repo-3"
 ],
 "ai-multimodal": [
+"news-261219-a",
 "news-261212-a",
 "news-261204-a",
 "news-261203-a",
@@ -313,6 +317,7 @@
 "claude-tokens"
 ],
 "ai-quantization": [
+"news-261219-a",
 "news-261218-a",
 "news-261217-a",
 "news-261212-a",
@@ -436,6 +441,7 @@
 "news-repo-2"
 ],
 "ai-tool-use": [
+"news-261219-a",
 "news-261218-a",
 "news-261217-a",
 "news-261215-a",
@@ -601,6 +607,7 @@
 "be-map"
 ],
 "ca-cpu": [
+"news-261219-a",
 "os-concurrency-async",
 "js-event-loop",
 "cloud-k8s-intro",
@@ -1013,6 +1020,7 @@
 "ai-generative"
 ],
 "ml-inference": [
+"news-261219-a",
 "news-261218-a",
 "news-261215-a",
 "news-261212-a",
@@ -1032,6 +1040,7 @@
 "news-repo-3"
 ],
 "ml-local-models": [
+"news-261219-a",
 "news-261212-a",
 "news-261208-a",
 "news-261128-a",
@@ -1066,6 +1075,7 @@
 "bd-supervised"
 ],
 "ml-pretraining": [
+"news-261219-a",
 "news-261215-a",
 "news-261203-a",
 "ai-finetuning",
@@ -1076,6 +1086,7 @@
 "ai-llm"
 ],
 "ml-transformer": [
+"news-261219-a",
 "news-261218-a",
 "news-261202-a",
 "news-261201-a",
@@ -1115,6 +1126,7 @@
 "net-http"
 ],
 "net-http": [
+"news-261219-a",
 "news-261213-a",
 "news-261125-a",
 "fallback-and-rollback",
@@ -1205,6 +1217,7 @@
 "mk-comment-bot"
 ],
 "news-261212-a": [
+"news-261219-a",
 "news-261215-a"
 ],
 "news-261216-a": [
