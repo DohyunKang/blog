@@ -2617,6 +2617,25 @@
         "投影模型",
         "证据片段"
       ]
+    },
+    {
+      "slug": "news-261220-a",
+      "all": [
+        "Rattle",
+        "AnTT"
+      ],
+      "ko": [
+        "래틀"
+      ],
+      "en": [
+        "Rattle language"
+      ],
+      "ja": [
+        "Rattle言語"
+      ],
+      "zh": [
+        "Rattle语言"
+      ]
     }
   ]
 }

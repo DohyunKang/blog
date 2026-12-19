@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261220-a",
+    "title": "Rattle, AI가 짠 코드를 x86 기계어 바이트까지 수학적으로 검증하려는 Anthropic의 러스트 계열 언어",
+    "date": "2026-12-20",
+    "tags": [
+      "공부노트",
+      "AI",
+      "CS"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "⚙️",
+    "summary": "Anthropic이 LLM 코딩 시대의 정확성 검증을 목표로 만든 의존 타입 언어 Rattle을 연구 프리뷰로 공개했길래, 공식 저장소 README를 읽어 봤다.",
+    "title_en": "Rattle: Anthropic's Rust-Like Dependently Typed Language for Formally Verifying AI-Written Code Down to x86 Machine Bytes",
+    "summary_en": "Anthropic released Rattle as a research preview for end-to-end formal verification in the era of LLM-written code, so I read the official repository README.",
+    "title_ja": "Rattle、AIが書いたコードをx86機械語バイトまで数学的に検証しようとするAnthropicのRust系言語",
+    "summary_ja": "AnthropicがLLMコーディング時代の正確性検証を目指して作った依存型言語Rattleを研究プレビューとして公開したというので、公式リポジトリのREADMEを読んでみた。",
+    "title_zh": "Rattle：Anthropic 推出的类 Rust 依赖类型语言，试图将 AI 编写的代码一路形式化验证到 x86 机器码字节",
+    "summary_zh": "Anthropic 以研究预览形式公开了面向 LLM 编程时代的依赖类型语言 Rattle，我把官方仓库的 README 读了一遍。"
+  },
+  {
     "slug": "news-261219-a",
     "title": "Muse Glimmer 1.5, 30B 밀집 모델에 4비트 양자화와 투기적 디코딩을 묶어 32GB 램에서 100만 토큰 에이전트를 돌리는 메타의 오픈 모델",
     "date": "2026-12-19",
