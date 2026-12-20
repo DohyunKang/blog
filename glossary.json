@@ -2636,6 +2636,25 @@
       "zh": [
         "Rattle语言"
       ]
+    },
+    {
+      "slug": "news-261221-a",
+      "all": [
+        "Nemotron 3.5 Decision"
+      ],
+      "ko": [
+        "의사결정 모델"
+      ],
+      "en": [
+        "decision model",
+        "decision models"
+      ],
+      "ja": [
+        "意思決定モデル"
+      ],
+      "zh": [
+        "决策模型"
+      ]
     }
   ]
 }

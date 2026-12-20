@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261221-a",
+    "title": "Nemotron 3.5 Decision, 문장을 쓰지 않고 선택지 확률만 18ms 만에 돌려주는 NVIDIA의 8B 의사결정 모델",
+    "date": "2026-12-21",
+    "tags": [
+      "공부노트",
+      "AI",
+      "에이전트"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "⚖️",
+    "summary": "AI 에이전트의 라우팅·보안 검사·분류 같은 작은 판단을 텍스트 생성 없이 확률로 처리하는 NVIDIA의 오픈 8B 의사결정 모델이 공개돼 공식 기술 블로그를 읽어 봤다.",
+    "title_en": "Nemotron 3.5 Decision: NVIDIA's Open 8B Decision Model That Returns Option Probabilities in 18ms Without Generating Text",
+    "summary_en": "NVIDIA released an open 8B decision model that handles routine agent routing, security checks, and triage as option probabilities instead of text generation, so I read the official technical blog.",
+    "title_ja": "Nemotron 3.5 Decision、文章を生成せず選択肢の確率だけを18msで返すNVIDIAの8B意思決定モデル",
+    "summary_ja": "AIエージェントのルーティングや安全検査などの小さな判断を、テキスト生成なしで確率として返すNVIDIAのオープン8B意思決定モデルが公開されたので公式技術ブログを読んでみた。",
+    "title_zh": "Nemotron 3.5 Decision：不生成文本、18ms 直接返回选项概率的 NVIDIA 开源 8B 决策模型",
+    "summary_zh": "NVIDIA 发布了不靠生成文本、直接以选项概率处理智能体路由、安全检查与分流的开源 8B 决策模型，读了官方技术博客做个笔记。"
+  },
+  {
     "slug": "news-261220-a",
     "title": "Rattle, AI가 짠 코드를 x86 기계어 바이트까지 수학적으로 검증하려는 Anthropic의 러스트 계열 언어",
     "date": "2026-12-20",
