@@ -65,6 +65,7 @@
 "ai-graphrag"
 ],
 "ai-context-window": [
+"news-261223-a",
 "news-261222-a",
 "news-261219-a",
 "news-261218-a",
@@ -315,6 +316,7 @@
 "ai-context"
 ],
 "ai-prompt-caching": [
+"news-261223-a",
 "news-261211-a",
 "ai-cost-routing",
 "ai-map",
@@ -428,6 +430,7 @@
 "news-harness-3"
 ],
 "ai-subagent": [
+"news-261223-a",
 "news-261218-a",
 "news-261213-a",
 "news-261209-a",

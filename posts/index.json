@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261223-a",
+    "title": "Kimi K3.2 Flash, 캐시 입력 98% 할인과 병렬 서브에이전트에 초점을 맞춘 Moonshot AI의 첫 경량·고속 모델",
+    "date": "2026-12-23",
+    "tags": [
+      "공부노트",
+      "AI",
+      "LLM"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "⚡",
+    "summary": "Moonshot AI가 12월 22일 100만 컨텍스트와 이미지·영상 입력, 98% 캐시 할인을 앞세운 첫 Flash 모델 Kimi K3.2 Flash를 공개해 공식 기술 블로그를 읽고 핵심 구조와 한계를 정리했다.",
+    "title_en": "Kimi K3.2 Flash: Moonshot AI's First Fast, Low-Cost Model Built for 98% Cached Input Discounts and Parallel Subagents",
+    "summary_en": "Moonshot AI announced Kimi K3.2 Flash on December 22 with a 1M context window, native image/video input, and a 98% prompt-caching discount; I read the official blog post to summarize its design and known limitations.",
+    "title_ja": "Kimi K3.2 Flash、キャッシュ入力98%割引と並列サブエージェントに焦点を当てたMoonshot AI初の軽量・高速モデル",
+    "summary_ja": "Moonshot AIが12月22日に100万コンテキストと画像・動画入力、98%キャッシュ割引を備えた初のFlashモデルKimi K3.2 Flashを発表したため、公式技術ブログを読んで要点と制限をまとめた。",
+    "title_zh": "Kimi K3.2 Flash：主打 98% 缓存折扣与并行子智能体的 Moonshot AI 首款轻量高速模型",
+    "summary_zh": "Moonshot AI 于 12 月 22 日发布支持百万上下文、原生图像视频输入与 98% 缓存折扣的首款 Flash 模型 Kimi K3.2 Flash，读完官方技术博客整理其核心设计与已知局限。"
+  },
+  {
     "slug": "news-261222-a",
     "title": "Claude Opus 5.6·Sonnet 5.6, 시각·공간 추론과 코딩 성능을 끌어올리고 고위험 분야는 이전 모델로 돌리는 Anthropic의 새 플래그십",
     "date": "2026-12-22",
