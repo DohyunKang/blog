@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261222-a",
+    "title": "Claude Opus 5.6·Sonnet 5.6, 시각·공간 추론과 코딩 성능을 끌어올리고 고위험 분야는 이전 모델로 돌리는 Anthropic의 새 플래그십",
+    "date": "2026-12-22",
+    "tags": [
+      "공부노트",
+      "AI",
+      "LLM"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🧠",
+    "summary": "Anthropic이 12월 21일 기존과 같은 가격으로 Claude Opus 5.6과 Sonnet 5.6을 공개하고, 생물학·암호학·LLM 사전학습 연구 등 고위험 요청을 분류기로 이전 모델에 우회하는 안전장치를 도입해 공식 발표문을 읽어 봤다.",
+    "title_en": "Claude Opus 5.6 & Sonnet 5.6: Anthropic's New Flagships Boosting Coding and Spatial Reasoning While Rerouting High-Risk Queries",
+    "summary_en": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same pricing on December 21 with stronger coding and spatial reasoning plus classifier-based rerouting for high-risk domains, so I read the official announcement.",
+    "title_ja": "Claude Opus 5.6・Sonnet 5.6、視覚・空間推論とコーディング性能を高め高リスク領域は旧モデルへ迂回させるAnthropicの新フラッグシップ",
+    "summary_ja": "Anthropicが12月21日に価格据え置きでClaude Opus 5.6とSonnet 5.6を発表し、生物学・暗号学・LLM事前学習研究などの高リスク要求を分類器で旧モデルへ迂回する安全策を導入したため公式発表を読んでまとめた。",
+    "title_zh": "Claude Opus 5.6 与 Sonnet 5.6：提升编程与空间推理并把高风险请求重定向至旧模型的 Anthropic 新旗舰",
+    "summary_zh": "Anthropic 于 12 月 21 日加量不加价发布 Claude Opus 5.6 和 Sonnet 5.6，并引入针对生物、密码学与 LLM 预训练研究等高风险请求的分类器重定向安全机制，读了官方公告做个笔记。"
+  },
+  {
     "slug": "news-261221-a",
     "title": "Nemotron 3.5 Decision, 문장을 쓰지 않고 선택지 확률만 18ms 만에 돌려주는 NVIDIA의 8B 의사결정 모델",
     "date": "2026-12-21",
