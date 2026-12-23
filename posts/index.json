@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261224-a",
+    "title": "NVIDIA NOCA, 에이전트 샌드박스와 타깃 VM을 분리해 데스크톱·브라우저·터미널을 제어하는 오픈소스 컴퓨터 사용 에이전트",
+    "date": "2026-12-24",
+    "tags": [
+      "공부노트",
+      "AI",
+      "에이전트"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🖥️",
+    "summary": "NVIDIA가 OpenShell 샌드박스와 타깃 VM을 분리하고 자격 증명 분리·역할 분담(Planner/Executor/Assessor)을 적용한 오픈소스 컴퓨터 사용 에이전트 NOCA를 공개해 공식 README를 읽고 구조와 벤치마크를 정리했다.",
+    "title_en": "NVIDIA NOCA: An Open-Source Computer-Use Agent Separating the Agent Sandbox from the Target VM",
+    "summary_en": "NVIDIA open-sourced NOCA, a computer-use agent harness isolating the agent in an OpenShell sandbox from target VMs with credential separation and Planner/Executor/Assessor roles; I summarized its architecture and benchmark results from the official README.",
+    "title_ja": "NVIDIA NOCA、エージェント用サンドボックスとターゲットVMを分離してデスクトップ・ブラウザ・ターミナルを操作するオープンソースエージェント",
+    "summary_ja": "NVIDIAがOpenShellサンドボックスとターゲットVMを分離し、認証情報分離とPlanner/Executor/Assessor役割分担を備えたオープンソースのコンピュータ操作エージェントNOCAを公開したため、公式READMEをもとに構造とベンチマークをまとめた。",
+    "title_zh": "NVIDIA NOCA：将智能体沙箱与目标虚拟机分离的开源计算机操作智能体",
+    "summary_zh": "英伟达开源了将 OpenShell 沙箱与目标 VM 隔离、并采用凭证分离与 Planner/Executor/Assessor 角色分工的计算机操作智能体 NOCA，本文基于官方 README 整理其架构与基准成绩。"
+  },
+  {
     "slug": "news-261223-a",
     "title": "Kimi K3.2 Flash, 캐시 입력 98% 할인과 병렬 서브에이전트에 초점을 맞춘 Moonshot AI의 첫 경량·고속 모델",
     "date": "2026-12-23",

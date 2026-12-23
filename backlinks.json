@@ -83,6 +83,7 @@
 "news-model-1"
 ],
 "ai-cost-routing": [
+"news-261224-a",
 "llm-proxy-model-routing"
 ],
 "ai-embedding": [
@@ -173,6 +174,7 @@
 "ai-graphrag"
 ],
 "ai-harness": [
+"news-261224-a",
 "news-261217-a",
 "news-261216-a",
 "news-261215-a",
@@ -267,6 +269,7 @@
 "ai-knowledge-graph"
 ],
 "ai-mcp": [
+"news-261224-a",
 "news-261211-a",
 "news-261125-a",
 "news-261124-a",
@@ -454,6 +457,7 @@
 "news-repo-2"
 ],
 "ai-tool-use": [
+"news-261224-a",
 "news-261222-a",
 "news-261219-a",
 "news-261218-a",
@@ -684,6 +688,7 @@
 "se-cicd"
 ],
 "cloud-docker": [
+"news-261224-a",
 "news-261206-a",
 "js-event-loop",
 "news-261124-a",
@@ -781,6 +786,7 @@
 "cs-map"
 ],
 "cs-os": [
+"news-261224-a",
 "news-261208-a",
 "concepts-from-automation-app",
 "news-261111-a",
@@ -1147,6 +1153,7 @@
 "net-http"
 ],
 "net-http": [
+"news-261224-a",
 "news-261219-a",
 "news-261213-a",
 "news-261125-a",
@@ -1263,6 +1270,7 @@
 "ca-io-bus"
 ],
 "os-filesystem": [
+"news-261224-a",
 "news-261209-a",
 "ai-skills",
 "cloud-docker",
