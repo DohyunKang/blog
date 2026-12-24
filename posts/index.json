@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261225-a",
+    "title": "GLM-5.4 오픈 웨이트 공개, 754B 모델의 중간 28개 층을 두 번 돌려 2T~3T급 추론을 노리는 Z.ai의 루프 트랜스포머",
+    "date": "2026-12-25",
+    "tags": [
+      "공부노트",
+      "AI",
+      "LLM"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🔁",
+    "summary": "Z.ai가 754B 파라미터 루프 트랜스포머 플래그십 모델 GLM-5.4의 오픈 웨이트를 공개해 공식 기술 블로그와 허깅페이스 저장소를 읽고 게이트 업데이트·하이브리드 KV 캐시·인덱스 재사용 구조를 정리했다.",
+    "title_en": "GLM-5.4 Open Weights: Z.ai's 754B Loop Transformer Running 28 Middle Layers Twice for 2T–3T-Class Reasoning",
+    "summary_en": "Z.ai open-sourced weights for GLM-5.4, a 754B Loop Transformer flagship model; I read the official blog and Hugging Face repo to summarize its gated updates, hybrid KV cache, and sparse index reuse.",
+    "title_ja": "GLM-5.4オープンウェイト公開、754Bモデルの中間28層を2回ループさせ2T〜3T級推論を狙うZ.aiのループトランスフォーマー",
+    "summary_ja": "Z.aiが754BループトランスフォーマーのフラッグシップモデルGLM-5.4のオープンウェイトを公開したため、公式技術ブログとHugging Faceリポジトリをもとに構造と要点をまとめた。",
+    "title_zh": "GLM-5.4 开放权重发布：将 754B 模型中间 28 层循环两遍以冲击 2T–3T 级推理的 Z.ai 循环 Transformer",
+    "summary_zh": "Z.ai 开源了 754B 循环 Transformer 旗舰模型 GLM-5.4 的权重，本文基于官方技术博客与 Hugging Face 仓库整理其门控更新、混合 KV 缓存与稀疏索引复用设计。"
+  },
+  {
     "slug": "news-261224-a",
     "title": "NVIDIA NOCA, 에이전트 샌드박스와 타깃 VM을 분리해 데스크톱·브라우저·터미널을 제어하는 오픈소스 컴퓨터 사용 에이전트",
     "date": "2026-12-24",

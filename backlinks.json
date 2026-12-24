@@ -20,6 +20,7 @@
 "news-repo-2"
 ],
 "ai-context": [
+"news-261225-a",
 "news-261221-a",
 "news-261219-a",
 "news-261217-a",
@@ -118,6 +119,7 @@
 "ai-graphrag"
 ],
 "ai-finetuning": [
+"news-261225-a",
 "news-261222-a",
 "news-261221-a",
 "news-261204-a",
@@ -300,6 +302,7 @@
 "news-repo-3"
 ],
 "ai-multimodal": [
+"news-261225-a",
 "news-261219-a",
 "news-261212-a",
 "news-261204-a",
@@ -457,6 +460,7 @@
 "news-repo-2"
 ],
 "ai-tool-use": [
+"news-261225-a",
 "news-261224-a",
 "news-261222-a",
 "news-261219-a",
@@ -579,6 +583,7 @@
 "jb-data-structure"
 ],
 "algo-two-pointer": [
+"news-261225-a",
 "news-261202-a",
 "algo-map",
 "algo-array-hash",
@@ -835,6 +840,7 @@
 "se-requirements-design"
 ],
 "db-index": [
+"news-261225-a",
 "news-261220-a",
 "news-261130-a",
 "db-map",
@@ -1045,6 +1051,7 @@
 "ai-generative"
 ],
 "ml-inference": [
+"news-261225-a",
 "news-261219-a",
 "news-261218-a",
 "news-261215-a",
@@ -1087,6 +1094,7 @@
 "news-repo-3"
 ],
 "ml-neural-net": [
+"news-261225-a",
 "news-261212-a",
 "news-261127-a",
 "ai-quantization",
@@ -1101,6 +1109,7 @@
 "bd-supervised"
 ],
 "ml-pretraining": [
+"news-261225-a",
 "news-261222-a",
 "news-261219-a",
 "news-261215-a",
@@ -1113,6 +1122,7 @@
 "ai-llm"
 ],
 "ml-transformer": [
+"news-261225-a",
 "news-261219-a",
 "news-261218-a",
 "news-261202-a",
@@ -1230,10 +1240,14 @@
 "net-dns-routing",
 "net-socket"
 ],
+"news-261127-a": [
+"news-261225-a"
+],
 "news-261130-a": [
 "news-261214-a"
 ],
 "news-261201-a": [
+"news-261225-a",
 "news-261215-a",
 "news-261212-a"
 ],
@@ -1246,6 +1260,7 @@
 "mk-comment-bot"
 ],
 "news-261212-a": [
+"news-261225-a",
 "news-261219-a",
 "news-261215-a"
 ],
@@ -1254,6 +1269,9 @@
 "news-261215-a",
 "news-261121-a",
 "news-261111-a"
+],
+"news-261225-a": [
+"news-261207-a"
 ],
 "os-concurrency-async": [
 "js-event-loop",

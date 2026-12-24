@@ -2062,7 +2062,8 @@
       ],
       "en": [
         "looped transformer",
-        "looped transformers"
+        "looped transformers",
+        "loop transformer"
       ],
       "ja": [
         "ループトランスフォーマー"
@@ -2700,6 +2701,12 @@
       ],
       "zh": [
         "计算机操作智能体"
+      ]
+    },
+    {
+      "slug": "news-261225-a",
+      "all": [
+        "GLM-5.4"
       ]
     }
   ]
