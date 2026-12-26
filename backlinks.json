@@ -176,6 +176,7 @@
 "ai-graphrag"
 ],
 "ai-harness": [
+"news-261226-a",
 "news-261224-a",
 "news-261217-a",
 "news-261216-a",
@@ -400,6 +401,7 @@
 "claude-tokens"
 ],
 "ai-skills": [
+"news-261226-a",
 "news-261220-a",
 "news-261211-a",
 "news-261209-a",
@@ -436,6 +438,7 @@
 "news-harness-3"
 ],
 "ai-subagent": [
+"news-261226-a",
 "news-261223-a",
 "news-261218-a",
 "news-261213-a",
@@ -631,6 +634,7 @@
 "be-map"
 ],
 "ca-cpu": [
+"news-261226-a",
 "news-261220-a",
 "news-261219-a",
 "os-concurrency-async",
@@ -1288,6 +1292,7 @@
 "ca-io-bus"
 ],
 "os-filesystem": [
+"news-261226-a",
 "news-261224-a",
 "news-261209-a",
 "ai-skills",
@@ -1307,6 +1312,7 @@
 "ca-memory-hierarchy"
 ],
 "os-process-thread": [
+"news-261226-a",
 "news-261220-a",
 "news-261218-a",
 "os-concurrency-async",

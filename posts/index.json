@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261226-a",
+    "title": "NVIDIA nano-code2video, 픽셀 대신 블렌더 파이썬 코드로 편집 가능한 3D 영상을 만드는 멀티에이전트 하네스",
+    "date": "2026-12-26",
+    "tags": [
+      "공부노트",
+      "AI",
+      "에이전트"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🎬",
+    "summary": "NVIDIA Research가 텍스트 기획안으로 블렌더 3D 영상을 코드 생성·렌더링하는 nano-code2video를 오픈소스로 공개해 공식 저장소의 아키텍처와 17회 실측 비용·시간 로그를 정리했다.",
+    "title_en": "NVIDIA nano-code2video: Multi-Agent Harness Turning Written Briefs into Editable 3D Blender Videos via Code",
+    "summary_en": "NVIDIA Research open-sourced nano-code2video under NVlabs/nanolize; I read the official repository's README, architecture guide, and 17-run benchmark logs to summarize its deterministic Slurm harness and real costs.",
+    "title_ja": "NVIDIA nano-code2video、ピクセルではなくBlender Pythonコードで編集可能な3D映像を作るマルチエージェントハーネス",
+    "summary_ja": "NVIDIA Researchがテキスト企画書からBlenderの3D映像をコード生成するnano-code2videoをオープンソース公開したため、公式リポジトリの設計と17回実測ログを整理した。",
+    "title_zh": "NVIDIA nano-code2video：用 Blender Python 代码而非像素生成可编辑 3D 视频的多智能体 Harness",
+    "summary_zh": "NVIDIA Research 开源了通过编写代码在 Blender 中生成可编辑 3D 视频的 nano-code2video，本文基于官方仓库整理其确定性 Slurm 调度架构与 17 次实测成本日志。"
+  },
+  {
     "slug": "news-261225-a",
     "title": "GLM-5.4 오픈 웨이트 공개, 754B 모델의 중간 28개 층을 두 번 돌려 2T~3T급 추론을 노리는 Z.ai의 루프 트랜스포머",
     "date": "2026-12-25",
