@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261227-a",
+    "title": "Ling-3.3-flash, 크기는 그대로 두고 점수와 긴 문맥 처리량을 끌어올린 앤트그룹의 560B 오픈 멀티모달 MoE",
+    "date": "2026-12-27",
+    "tags": [
+      "공부노트",
+      "AI",
+      "LLM"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🐜",
+    "summary": "앤트그룹이 MIT 라이선스로 공개한 Ling-3.3-flash의 하이브리드 선형 MoE 구조와 발표된 성능·처리량 수치를 공식 보도자료와 모델 카드로 정리했다.",
+    "title_en": "Ling-3.3-flash: Ant Group's 560B Open Multimodal MoE That Raises Scores and Long-Context Throughput at the Same Size",
+    "summary_en": "A summary of the hybrid-linear MoE architecture and reported performance and throughput of Ant Group's MIT-licensed Ling-3.3-flash, based on the official press release and model card.",
+    "title_ja": "Ling-3.3-flash、規模はそのままにスコアと長文脈スループットを引き上げたAnt Groupの560BオープンマルチモーダルMoE",
+    "summary_ja": "Ant GroupがMITライセンスで公開したLing-3.3-flashのハイブリッド線形MoE構造と発表された性能・スループットを、公式発表とモデルカードで整理した。",
+    "title_zh": "Ling-3.3-flash：规模不变、提升得分与长上下文吞吐的蚂蚁集团560B开源多模态MoE",
+    "summary_zh": "根据官方新闻稿和模型卡，整理蚂蚁集团以MIT许可证开源的Ling-3.3-flash的混合线性MoE结构及公布的性能与吞吐数据。"
+  },
+  {
     "slug": "news-261226-a",
     "title": "NVIDIA nano-code2video, 픽셀 대신 블렌더 파이썬 코드로 편집 가능한 3D 영상을 만드는 멀티에이전트 하네스",
     "date": "2026-12-26",

@@ -20,6 +20,7 @@
 "news-repo-2"
 ],
 "ai-context": [
+"news-261227-a",
 "news-261225-a",
 "news-261221-a",
 "news-261219-a",
@@ -303,6 +304,7 @@
 "news-repo-3"
 ],
 "ai-multimodal": [
+"news-261227-a",
 "news-261225-a",
 "news-261219-a",
 "news-261212-a",
@@ -1055,6 +1057,7 @@
 "ai-generative"
 ],
 "ml-inference": [
+"news-261227-a",
 "news-261225-a",
 "news-261219-a",
 "news-261218-a",
@@ -1098,6 +1101,7 @@
 "news-repo-3"
 ],
 "ml-neural-net": [
+"news-261227-a",
 "news-261225-a",
 "news-261212-a",
 "news-261127-a",
@@ -1126,6 +1130,7 @@
 "ai-llm"
 ],
 "ml-transformer": [
+"news-261227-a",
 "news-261225-a",
 "news-261219-a",
 "news-261218-a",
@@ -1251,6 +1256,7 @@
 "news-261214-a"
 ],
 "news-261201-a": [
+"news-261227-a",
 "news-261225-a",
 "news-261215-a",
 "news-261212-a"
