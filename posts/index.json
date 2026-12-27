@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261228-a",
+    "title": "Hy4.1 flash, 220B 중 12B만 켜고 자주 나오는 단어 묶음은 해시로 찾아 붙이는 텐센트의 업무·컴퓨터 사용용 오픈 웨이트 모델",
+    "date": "2026-12-28",
+    "tags": [
+      "공부노트",
+      "AI",
+      "LLM"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🐧",
+    "summary": "텐센트가 공개한 Hy4.1 flash의 하이브리드 어텐션, LatentMoE, Engram, 내장 초안 모델 구조와 발표된 컴퓨터 사용 점수를 공식 모델 카드로 정리했다.",
+    "title_en": "Hy4.1 flash: Tencent's Open-Weight Model for Office Work and Computer Use That Activates 12B of 220B and Looks Up Common Phrases by Hash",
+    "summary_en": "A summary of the hybrid attention, LatentMoE, Engram and built-in drafter in Tencent's Hy4.1 flash, plus its reported computer-use score, based on the official model card.",
+    "title_ja": "Hy4.1 flash、220Bのうち12Bだけを動かし頻出の語の組をハッシュで引くTencentの業務・コンピュータ操作向けオープンウェイトモデル",
+    "summary_ja": "Tencentが公開したHy4.1 flashのハイブリッドアテンション、LatentMoE、Engram、内蔵ドラフトモデルの構造と発表されたコンピュータ操作スコアを公式モデルカードで整理した。",
+    "title_zh": "Hy4.1 flash：220B中只激活12B、用哈希查表处理常见词组的腾讯办公与电脑操作开放权重模型",
+    "summary_zh": "根据官方模型卡，整理腾讯Hy4.1 flash的混合注意力、LatentMoE、Engram、内置草稿模型结构及公布的电脑操作得分。"
+  },
+  {
     "slug": "news-261227-a",
     "title": "Ling-3.3-flash, 크기는 그대로 두고 점수와 긴 문맥 처리량을 끌어올린 앤트그룹의 560B 오픈 멀티모달 MoE",
     "date": "2026-12-27",
