@@ -2740,6 +2740,29 @@
         "Hy4.1 flash",
         "Hy4.1-flash"
       ]
+    },
+    {
+      "slug": "news-261229-a",
+      "all": [
+        "DM1-Flash"
+      ],
+      "ko": [
+        "VLA 모델",
+        "액션 청크"
+      ],
+      "en": [
+        "VLA model",
+        "vision-language-action model",
+        "action chunk"
+      ],
+      "ja": [
+        "VLAモデル",
+        "アクションチャンク"
+      ],
+      "zh": [
+        "VLA模型",
+        "动作块"
+      ]
     }
   ]
 }

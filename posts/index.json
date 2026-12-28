@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261229-a",
+    "title": "DM1-Flash, 카메라 세 장과 말 한 줄로 로봇 팔 50스텝 동작을 한 번에 내는 덱스말의 5B 오픈 VLA 모델",
+    "date": "2026-12-29",
+    "tags": [
+      "공부노트",
+      "AI",
+      "AI 모델"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🦾",
+    "summary": "덱스말이 공개한 DM1-Flash의 입력·출력 구조, Thinking/Non-Thinking 모드, 여러 로봇 제로샷 전이와 발표된 실기 성공률을 공식 모델 카드로 정리했다.",
+    "title_en": "DM1-Flash: Dexmal's 5B Open VLA Model That Turns Three Camera Images and One Instruction into 50 Steps of Robot-Arm Motion",
+    "summary_en": "A summary of DM1-Flash's inputs and outputs, Thinking/Non-Thinking modes, zero-shot transfer across robots and reported real-robot success rates, based on the official model card.",
+    "title_ja": "DM1-Flash、カメラ3枚と一言の指示からロボットアーム50ステップ分の動作を一度に出すDexmalの5BオープンVLAモデル",
+    "summary_ja": "Dexmalが公開したDM1-Flashの入出力構造、Thinking/Non-Thinkingモード、複数ロボットへのゼロショット転移と発表された実機成功率を公式モデルカードで整理した。",
+    "title_zh": "DM1-Flash：用三路摄像头画面和一句指令一次生成机械臂50步动作的Dexmal 5B开源VLA模型",
+    "summary_zh": "根据官方模型卡，整理Dexmal开源的DM1-Flash的输入输出结构、Thinking/Non-Thinking模式、跨机器人零样本迁移及公布的真机成功率。"
+  },
+  {
     "slug": "news-261228-a",
     "title": "Hy4.1 flash, 220B 중 12B만 켜고 자주 나오는 단어 묶음은 해시로 찾아 붙이는 텐센트의 업무·컴퓨터 사용용 오픈 웨이트 모델",
     "date": "2026-12-28",
