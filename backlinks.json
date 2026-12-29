@@ -90,6 +90,7 @@
 "llm-proxy-model-routing"
 ],
 "ai-embedding": [
+"news-261230-a",
 "news-261210-a",
 "news-261129-a",
 "news-261119-a",
@@ -395,6 +396,7 @@
 "ai-map"
 ],
 "ai-session": [
+"news-261230-a",
 "news-261207-a",
 "news-261206-a",
 "move-folders-without-breaking",
@@ -469,6 +471,7 @@
 "news-repo-2"
 ],
 "ai-tool-use": [
+"news-261230-a",
 "news-261225-a",
 "news-261224-a",
 "news-261222-a",
@@ -1062,6 +1065,7 @@
 "ai-generative"
 ],
 "ml-inference": [
+"news-261230-a",
 "news-261228-a",
 "news-261227-a",
 "news-261225-a",

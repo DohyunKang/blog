@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261230-a",
+    "title": "LLaDA3.0-Live, 말하면서 듣고 작업 중인 에이전트에도 말로 새 지시를 전하는 앤트그룹의 오픈 음성 모델",
+    "date": "2026-12-30",
+    "tags": [
+      "공부노트",
+      "AI",
+      "AI 모델"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🎙️",
+    "summary": "앤트그룹이 공개한 LLaDA3.0-Live의 동시 듣기·말하기 구조, 비동기 작업 위임, 발표된 성능과 한계를 공식 모델 카드로 정리했다.",
+    "title_en": "LLaDA3.0-Live: Ant Group's Open Speech Model That Listens While Speaking and Sends New Voice Instructions to Working Agents",
+    "summary_en": "A summary of the simultaneous listening and speaking, asynchronous task delegation, and reported performance and limitations of Ant Group's LLaDA3.0-Live, based on the official model card.",
+    "title_ja": "LLaDA3.0-Live、話しながら聞き、作業中のエージェントにも音声で新しい指示を伝えるAnt Groupのオープン音声モデル",
+    "summary_ja": "Ant Groupが公開したLLaDA3.0-Liveの同時に聞いて話す構造、非同期のタスク委任、発表された性能と限界を公式モデルカードで整理した。",
+    "title_zh": "LLaDA3.0-Live：边说边听、还能用语音给工作中的智能体下达新指令的蚂蚁集团开源语音模型",
+    "summary_zh": "根据官方模型卡，整理蚂蚁集团发布的LLaDA3.0-Live的同时听说结构、异步任务委派，以及公布的性能和局限。"
+  },
+  {
     "slug": "news-261229-a",
     "title": "DM1-Flash, 카메라 세 장과 말 한 줄로 로봇 팔 50스텝 동작을 한 번에 내는 덱스말의 5B 오픈 VLA 모델",
     "date": "2026-12-29",
