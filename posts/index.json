@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-261231-a",
+    "title": "MiniCPM-o 5.5, 영상을 보고 말하는 도중에도 도구를 부르고 아이패드에서도 도는 OpenBMB의 35B 오픈 풀듀플렉스 에이전트 모델",
+    "date": "2026-12-31",
+    "tags": [
+      "공부노트",
+      "AI",
+      "AI 모델"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "👁️",
+    "summary": "OpenBMB가 공개한 MiniCPM-o 5.5의 시분할 처리 구조, 대화 중 도구 실행, 앞단·뒷단 작업 분리, 발표된 성능과 한계를 공식 모델 카드로 정리했다.",
+    "title_en": "MiniCPM-o 5.5: OpenBMB's 35B Open Full-Duplex Agent Model That Calls Tools While Watching and Talking, and Runs on an iPad",
+    "summary_en": "A summary of MiniCPM-o 5.5's time-division processing, tool use during conversation, foreground/background task split, and reported performance and limitations, based on the official model card.",
+    "title_ja": "MiniCPM-o 5.5、映像を見て話しながらツールを呼び、iPadでも動くOpenBMBの35Bオープン・フルデュプレックスエージェントモデル",
+    "summary_ja": "OpenBMBが公開したMiniCPM-o 5.5の時分割処理構造、会話中のツール実行、前面・背後の作業分離、発表された性能と限界を公式モデルカードで整理した。",
+    "title_zh": "MiniCPM-o 5.5：边看边说还能调用工具、可在iPad上运行的OpenBMB 35B开源全双工智能体模型",
+    "summary_zh": "根据官方模型卡，整理OpenBMB发布的MiniCPM-o 5.5的时分处理结构、对话中的工具执行、前后台任务分离，以及公布的性能和局限。"
+  },
+  {
     "slug": "news-261230-a",
     "title": "LLaDA3.0-Live, 말하면서 듣고 작업 중인 에이전트에도 말로 새 지시를 전하는 앤트그룹의 오픈 음성 모델",
     "date": "2026-12-30",
