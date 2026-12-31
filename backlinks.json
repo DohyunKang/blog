@@ -179,6 +179,7 @@
 "ai-graphrag"
 ],
 "ai-harness": [
+"push-before-delete-agent-choice-log",
 "news-261228-a",
 "news-261226-a",
 "news-261224-a",
@@ -753,6 +754,7 @@
 "ai-observability"
 ],
 "cloud-secrets": [
+"push-before-delete-agent-choice-log",
 "webhook-bearer-data-retention",
 "cloud-aws-core",
 "llm-proxy-model-routing",
@@ -787,6 +789,7 @@
 "jb-design-pattern"
 ],
 "cs-git": [
+"push-before-delete-agent-choice-log",
 "news-261116-a",
 "news-261115-a",
 "news-261105-b",
@@ -1040,6 +1043,7 @@
 "net-socket"
 ],
 "infra-rate-limit": [
+"push-before-delete-agent-choice-log",
 "fallback-and-rollback",
 "ai-guardrails",
 "infra-map",

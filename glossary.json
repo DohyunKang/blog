@@ -2782,6 +2782,22 @@
       "zh": [
         "全双工"
       ]
+    },
+    {
+      "slug": "push-before-delete-agent-choice-log",
+      "ko": [
+        "추적되지 않는 파일"
+      ],
+      "en": [
+        "untracked file",
+        "untracked files"
+      ],
+      "ja": [
+        "未追跡ファイル"
+      ],
+      "zh": [
+        "未跟踪文件"
+      ]
     }
   ]
 }

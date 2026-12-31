@@ -1,5 +1,24 @@
 [
   {
+    "slug": "push-before-delete-agent-choice-log",
+    "title": "지우기 전에 푸시하면 된다고 생각했는데",
+    "date": "2026-12-31",
+    "tags": [
+      "공부노트",
+      "CS",
+      "에이전트"
+    ],
+    "series": "프로젝트에서 나온 개념",
+    "emoji": "🧹",
+    "summary": "폴더 정리하다가 푸시가 어디까지 지켜 주는지 알게 됐고, 저녁엔 AI한테 일 맡기는 걸 기록으로 고르기로 했다.",
+    "title_en": "I Thought Pushing First Made Deleting Safe",
+    "summary_en": "Cleaning up folders taught me how far a push actually protects you, and in the evening I decided to pick AI agents from a log.",
+    "title_ja": "消す前にpushすれば大丈夫だと思っていた",
+    "summary_ja": "フォルダを整理していてpushがどこまで守ってくれるか分かって、夜はAIに仕事を任せるのを記録で選ぶことにした。",
+    "title_zh": "以为删之前 push 一下就行",
+    "summary_zh": "整理文件夹时才知道 push 到底能保住多少，晚上又决定按记录来选把活交给哪个 AI。"
+  },
+  {
     "slug": "news-261231-a",
     "title": "MiniCPM-o 5.5, 영상을 보고 말하는 도중에도 도구를 부르고 아이패드에서도 도는 OpenBMB의 35B 오픈 풀듀플렉스 에이전트 모델",
     "date": "2026-12-31",
