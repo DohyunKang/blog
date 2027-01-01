@@ -1349,6 +1349,7 @@
 "ca-memory-hierarchy"
 ],
 "os-process-thread": [
+"fencing-token-append-only-log",
 "news-261226-a",
 "news-261220-a",
 "news-261218-a",
@@ -1419,6 +1420,7 @@
 "os-filesystem"
 ],
 "os-sync-deadlock": [
+"fencing-token-append-only-log",
 "os-concurrency-async",
 "js-event-loop",
 "db-map",

@@ -2798,6 +2798,30 @@
       "zh": [
         "未跟踪文件"
       ]
+    },
+    {
+      "slug": "fencing-token-append-only-log",
+      "ko": [
+        "펜싱 토큰",
+        "스플릿 브레인",
+        "추가 전용 로그"
+      ],
+      "en": [
+        "fencing token",
+        "fencing tokens",
+        "split brain",
+        "append-only log"
+      ],
+      "ja": [
+        "フェンシングトークン",
+        "スプリットブレイン",
+        "追記専用ログ"
+      ],
+      "zh": [
+        "栅栏令牌",
+        "脑裂",
+        "只追加日志"
+      ]
     }
   ]
 }

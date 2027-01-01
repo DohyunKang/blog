@@ -1,5 +1,24 @@
 [
   {
+    "slug": "fencing-token-append-only-log",
+    "title": "담당을 바꿨는데 옛 담당이 늦게 답하면",
+    "date": "2027-01-01",
+    "tags": [
+      "공부노트",
+      "CS",
+      "에이전트"
+    ],
+    "series": "프로젝트에서 나온 개념",
+    "emoji": "🔢",
+    "summary": "에이전트 담당을 넘기는 걸 붙이다가, 늦게 도착한 결과를 어떻게 걸러야 하는지 알게 됐다.",
+    "title_en": "When the Old Owner Answers Late",
+    "summary_en": "Wiring up handoffs between agents, I learned how to filter out results that show up after someone else took over.",
+    "title_ja": "担当を替えたのに前の担当が遅れて返事をしたら",
+    "summary_ja": "エージェントの担当を引き継ぐ仕組みをつないでいて、遅れて届いた結果をどうはじくか分かった。",
+    "title_zh": "换了负责人，旧负责人却迟迟才回话",
+    "summary_zh": "在接智能体交接流程时，才知道该怎么过滤掉换人之后才到的结果。"
+  },
+  {
     "slug": "news-270101-a",
     "title": "River-1-Base, 4명이 60일 만에 처음부터 학습한 2.66T 파라미터 중 52.8B만 켜는 River AI의 오픈 베이스 모델",
     "date": "2027-01-01",
