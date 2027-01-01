@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-270101-a",
+    "title": "River-1-Base, 4명이 60일 만에 처음부터 학습한 2.66T 파라미터 중 52.8B만 켜는 River AI의 오픈 베이스 모델",
+    "date": "2027-01-01",
+    "tags": [
+      "공부노트",
+      "AI",
+      "LLM"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🌊",
+    "summary": "River AI가 공개한 River-1-Base의 50배 희소 MoE 구조, 57% MFU 학습 비결, 3:1 어텐션과 100만 토큰 문맥, 발표된 성능과 한계를 공식 발표 글로 정리했다.",
+    "title_en": "River-1-Base: River AI's Open Base Model That Activates Only 52.8B of 2.66T Parameters, Trained From Scratch by 4 People in 60 Days",
+    "summary_en": "A summary of River-1-Base's 50× sparse MoE design, how it trained at 57% MFU, its 3:1 attention and 1M-token context, and its reported results and limitations, based on River's official announcement.",
+    "title_ja": "River-1-Base、4人が60日でゼロから学習した2.66Tパラメータのうち52.8Bだけを動かすRiver AIのオープンベースモデル",
+    "summary_ja": "River AIが公開したRiver-1-Baseの50倍疎なMoE構造、MFU57%の学習、3:1アテンションと100万トークン文脈、発表された性能と限界を公式発表をもとにまとめた。",
+    "title_zh": "River-1-Base:4 人 60 天从零训练、2.66T 参数只激活 52.8B 的 River AI 开放基础模型",
+    "summary_zh": "依据官方发布文章,整理 River AI 发布的 River-1-Base 的 50 倍稀疏 MoE 结构、57% MFU 训练方法、3:1 注意力与 100 万 token 上下文,以及公布的性能与局限。"
+  },
+  {
     "slug": "push-before-delete-agent-choice-log",
     "title": "지우기 전에 푸시하면 된다고 생각했는데",
     "date": "2026-12-31",
