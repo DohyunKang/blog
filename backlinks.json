@@ -165,6 +165,7 @@
 "app-guardrails"
 ],
 "ai-hallucination": [
+"news-270102-a",
 "news-261219-a",
 "news-261207-a",
 "news-261106-a",
@@ -180,6 +181,7 @@
 "ai-graphrag"
 ],
 "ai-harness": [
+"news-270102-a",
 "push-before-delete-agent-choice-log",
 "news-261228-a",
 "news-261226-a",
@@ -646,6 +648,7 @@
 "be-map"
 ],
 "ca-cpu": [
+"news-270102-a",
 "news-261226-a",
 "news-261220-a",
 "news-261219-a",
@@ -1278,6 +1281,7 @@
 "news-261214-a"
 ],
 "news-261201-a": [
+"news-270102-a",
 "news-261228-a",
 "news-261227-a",
 "news-261225-a",
@@ -1294,6 +1298,7 @@
 "mk-comment-bot"
 ],
 "news-261212-a": [
+"news-270102-a",
 "news-261228-a",
 "news-261225-a",
 "news-261219-a",

@@ -1,5 +1,24 @@
 [
   {
+    "slug": "news-270102-a",
+    "title": "Agnes 3.1 Flash, 42B 중 4.4B만 켜고 같은 블록을 세 번 돌리는 Agnes AI의 Apache 2.0 비전-언어 MoE",
+    "date": "2027-01-02",
+    "tags": [
+      "공부노트",
+      "AI",
+      "AI 모델"
+    ],
+    "series": "AI 소식·분석",
+    "emoji": "🧩",
+    "summary": "하이브리드 어텐션, 가중치 공유 반복 블록, CPU에 둔 n-gram 표로 코딩 점수를 끌어올린 새 오픈 모델을 모델 카드로 정리했다.",
+    "title_en": "Agnes 3.1 Flash: Agnes AI's Apache 2.0 Vision-Language MoE That Activates 4.4B of 42B and Runs One Block Three Times",
+    "summary_en": "A model-card walkthrough of a new open model that lifts coding scores with hybrid attention, a weight-shared recurrent block and an n-gram table kept in CPU memory.",
+    "title_ja": "Agnes 3.1 Flash、42B中4.4Bだけを動かし同じブロックを3回回すAgnes AIのApache 2.0視覚言語MoE",
+    "summary_ja": "ハイブリッドアテンション、重み共有の反復ブロック、CPUに置いたn-gram表でコーディング性能を上げた新しいオープンモデルをモデルカードから整理した。",
+    "title_zh": "Agnes 3.1 Flash:42B 只激活 4.4B、同一模块跑三遍的 Agnes AI Apache 2.0 视觉语言 MoE",
+    "summary_zh": "根据模型卡整理这款用混合注意力、权重共享循环块和放在 CPU 内存的 n-gram 表提升编程分数的新开放模型。"
+  },
+  {
     "slug": "fencing-token-append-only-log",
     "title": "담당을 바꿨는데 옛 담당이 늦게 답하면",
     "date": "2027-01-01",
